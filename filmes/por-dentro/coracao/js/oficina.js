@@ -55,7 +55,7 @@ export function etiquetas(defs) {
     const ln = document.createElementNS(NS, 'polyline');
     ln.setAttribute('fill', 'none'); ln.setAttribute('stroke', 'rgba(255,255,255,0.85)'); ln.setAttribute('stroke-width', '3');
     const pt = document.createElementNS(NS, 'circle'); pt.setAttribute('r', '8');
-    pt.setAttribute('fill', d.q ? '#FACC15' : '#ffffff'); pt.setAttribute('stroke', '#0c0c10'); pt.setAttribute('stroke-width', '3');
+    pt.setAttribute('fill', d.q ? '#6C67BD' : '#ffffff'); pt.setAttribute('stroke', '#0c0c10'); pt.setAttribute('stroke-width', '3');
     fios.appendChild(ln); fios.appendChild(pt);
     return { d, el, ln, pt };
   });

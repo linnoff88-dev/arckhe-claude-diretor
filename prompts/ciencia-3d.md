@@ -4,7 +4,7 @@
 
 **Objetivo:** coração humano em 3D, batendo, com válvulas e fluxo de sangue, virando vídeo de 40 s.
 
-**Ferramenta indicada:** [reel-ciencia-3d](https://github.com/inematds/reel-ciencia-3d) (HyperFrames + Three.js) ou [hyperframes](https://github.com/heygen-com/hyperframes).
+**Ferramenta indicada:** [reel-ciencia-3d](https://github.com/linnoff88-dev/reel-ciencia-3d) (HyperFrames + Three.js) ou [hyperframes](https://github.com/heygen-com/hyperframes).
 
 **Prompt para colar:**
 

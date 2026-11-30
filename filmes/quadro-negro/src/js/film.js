@@ -132,9 +132,9 @@ export function build(W = 1920, H = 1080, TM) {
       const p2 = txtL('pergunta', 900, yB, 62, ag.end + .05, { lspeed: 90 }); g.push(...p2);
       g.push(...arrowS([[p2.x + 30, yB - 26], [p2.x + 200, yB - 30]], p2.end + .02, .18));
       const lx = p2.x + 360, ly = yB - 30;
-      const lp = arc(lx, ly, 105, -Math.PI * .5, Math.PI * 1.32, { kind: 'write', w: 10, color: 'inema', taper: .05, land: .6, skip: .12 });
+      const lp = arc(lx, ly, 105, -Math.PI * .5, Math.PI * 1.32, { kind: 'write', w: 10, color: 'arckhe', taper: .05, land: .6, skip: .12 });
       lp.t0 = wd('a2', 5) - lead; lp.t1 = lp.t0 + .55; g.push(lp);
-      const e = lp.at(lp.len), q = lp.at(lp.len - 30), hd = head(e[0], e[1], Math.atan2(e[1] - q[1], e[0] - q[0]), 40, { kind: 'write', w: 10, color: 'inema', taper: .1 });
+      const e = lp.at(lp.len), q = lp.at(lp.len - 30), hd = head(e[0], e[1], Math.atan2(e[1] - q[1], e[0] - q[0]), 40, { kind: 'write', w: 10, color: 'arckhe', taper: .1 });
       hd.t0 = lp.t1 + .02; hd.t1 = hd.t0 + .12; g.push(hd);
       g.push(...txtL('até terminar', lx + 150, yB, 50, wd('a2', 6) - lead, { lspeed: 80 }));
       box('chat', 'CHAT pergunta resposta 1 vez', g.slice(0, 1), 1e9);
@@ -153,9 +153,9 @@ export function build(W = 1920, H = 1080, TM) {
       const p2 = txtL('pergunta', x1, yB + 130, cap, ag.end + .05, { lspeed: 90 }); g.push(...p2);
       g.push(...arrowS([[x1 + wP + 20, yB + 108], [x1 + wP + 120, yB + 106]], p2.end + .02, .14, { hs: 32 }));
       const lx = x1 + wP + 230, ly = yB + 106;
-      const lp = arc(lx, ly, 82, -Math.PI * .5, Math.PI * 1.32, { kind: 'write', w: 10, color: 'inema', taper: .05, land: .6, skip: .12 });
+      const lp = arc(lx, ly, 82, -Math.PI * .5, Math.PI * 1.32, { kind: 'write', w: 10, color: 'arckhe', taper: .05, land: .6, skip: .12 });
       lp.t0 = wd('a2', 5) - lead; lp.t1 = lp.t0 + .5; g.push(lp);
-      const e = lp.at(lp.len), q = lp.at(lp.len - 30), hd = head(e[0], e[1], Math.atan2(e[1] - q[1], e[0] - q[0]), 34, { kind: 'write', w: 10, color: 'inema', taper: .1 });
+      const e = lp.at(lp.len), q = lp.at(lp.len - 30), hd = head(e[0], e[1], Math.atan2(e[1] - q[1], e[0] - q[0]), 34, { kind: 'write', w: 10, color: 'arckhe', taper: .1 });
       hd.t0 = lp.t1 + .02; hd.t1 = hd.t0 + .12; g.push(hd);
       g.push(...txtC('até terminar', C1, yB + 245, 48, wd('a2', 6) - lead, { lspeed: 80 }));
     }
@@ -176,15 +176,15 @@ export function build(W = 1920, H = 1080, TM) {
     NODES = X.map(x => [x, y]);
     loopS.push(...icon.bulb(X[0], iy, isz, tPen));
     const wPen = txtC('PENSAR', X[0], y, 78, tPen + .5, { lspeed: 60 }); loopS.push(...wPen);
-    loopS.push(...arrowS([[X[0] + 200, y - 30], [X[1] - 170, y - 32]], tAg - .25, .3, { color: 'inema', w: 10 }));
+    loopS.push(...arrowS([[X[0] + 200, y - 30], [X[1] - 170, y - 32]], tAg - .25, .3, { color: 'arckhe', w: 10 }));
     loopS.push(...icon.hammer(X[1], iy, isz, tAg));
     const wAg = txtC('AGIR', X[1], y, 78, tAg + .45, { lspeed: 60 }); loopS.push(...wAg);
     loopS.push(...txtC('web · arquivo · código', X[1], y + 95, 44, wd('l2', 6) - lead - .5, { lspeed: 110 }));
-    loopS.push(...arrowS([[X[1] + 170, y - 32], [X[2] - 200, y - 30]], tOl - .25, .3, { color: 'inema', w: 10 }));
+    loopS.push(...arrowS([[X[1] + 170, y - 32], [X[2] - 200, y - 30]], tOl - .25, .3, { color: 'arckhe', w: 10 }));
     loopS.push(...icon.eye(X[2], iy, isz, tOl));
     const wOl = txtC('OLHAR', X[2], y, 78, tOl + .5, { lspeed: 60 }); loopS.push(...wOl);
     T.ret = wd('l4', 4) - lead - .2;
-    loopS.push(...arrowS([[X[2], y + 40], [X[2] + 40, y + 200], [X[1] + 300, y + 285], [X[1] - 300, y + 285], [X[0] - 40, y + 200], [X[0], y + 45]], T.ret, .9, { color: 'inema', w: 10, hs: 44 }));
+    loopS.push(...arrowS([[X[2], y + 40], [X[2] + 40, y + 200], [X[1] + 300, y + 285], [X[1] - 300, y + 285], [X[0] - 40, y + 200], [X[0], y + 45]], T.ret, .9, { color: 'arckhe', w: 10, hs: 44 }));
     loopS.push(...txtC('de novo', X[1], y + 270, 50, T.ret + .55, { lspeed: 80 }));
     box('loop', 'PENSAR AGIR OLHAR', [...wPen, ...wAg, ...wOl]);
   } else {
@@ -192,23 +192,23 @@ export function build(W = 1920, H = 1080, TM) {
     NODES = Y.map(y => [xI, y]);
     loopS.push(...icon.bulb(xI, Y[0] - 30, isz, tPen));
     const wPen = txtL('PENSAR', xW, Y[0], 80, tPen + .5, { lspeed: 60 }); loopS.push(...wPen);
-    loopS.push(...arrowS([[xI, Y[0] + 70], [xI, Y[1] - 120]], tAg - .25, .22, { color: 'inema', w: 10, hs: 34 }));
+    loopS.push(...arrowS([[xI, Y[0] + 70], [xI, Y[1] - 120]], tAg - .25, .22, { color: 'arckhe', w: 10, hs: 34 }));
     loopS.push(...icon.hammer(xI, Y[1] - 30, isz, tAg));
     const wAg = txtL('AGIR', xW, Y[1], 80, tAg + .45, { lspeed: 60 }); loopS.push(...wAg);
     loopS.push(...txtL('web · arquivo', xW, Y[1] + 72, 40, wd('l2', 6) - lead - .5, { lspeed: 110 }));
     loopS.push(...txtL('código', xW, Y[1] + 132, 40, wd('l2', 11) - lead, { lspeed: 110 }));
-    loopS.push(...arrowS([[xI, Y[1] + 120], [xI, Y[2] - 120]], tOl - .25, .22, { color: 'inema', w: 10, hs: 34 }));
+    loopS.push(...arrowS([[xI, Y[1] + 120], [xI, Y[2] - 120]], tOl - .25, .22, { color: 'arckhe', w: 10, hs: 34 }));
     loopS.push(...icon.eye(xI, Y[2] - 30, isz, tOl));
     const wOl = txtL('OLHAR', xW, Y[2], 80, tOl + .5, { lspeed: 60 }); loopS.push(...wOl);
     T.ret = wd('l4', 4) - lead - .2;
-    loopS.push(...arrowS([[xW + latinWidth('OLHAR', 80) + 40, Y[2] - 30], [2000, Y[2] - 140], [2015, Y[1]], [2000, Y[0] + 60], [xW + latinWidth('PENSAR', 80) + 50, Y[0] - 30]], T.ret, .9, { color: 'inema', w: 10, hs: 38 }));
+    loopS.push(...arrowS([[xW + latinWidth('OLHAR', 80) + 40, Y[2] - 30], [2000, Y[2] - 140], [2015, Y[1]], [2000, Y[0] + 60], [xW + latinWidth('PENSAR', 80) + 50, Y[0] - 30]], T.ret, .9, { color: 'arckhe', w: 10, hs: 38 }));
     box('loop', 'PENSAR AGIR OLHAR', [...wPen, ...wAg, ...wOl]);
   }
   // contagem de voltas (risquinhos) enquanto a voz diz "cada volta fica anotada"
   const tally = [];
   {
     const x0 = P ? 1830 : 2330, y0 = P ? 1290 : 1250, hgt = P ? 70 : 80;
-    for (let i = 0; i < 3; i++) tally.push(mk([[x0 + i * 30, y0], [x0 + i * 30 + 4, y0 - hgt]], { color: 'inema', w: 8 }, ff('l4') + .05 + i * .22, .1));
+    for (let i = 0; i < 3; i++) tally.push(mk([[x0 + i * 30, y0], [x0 + i * 30 + 4, y0 - hgt]], { color: 'arckhe', w: 8 }, ff('l4') + .05 + i * .22, .1));
   }
   add(loopS, null); add(tally, null);
 
@@ -227,9 +227,9 @@ export function build(W = 1920, H = 1080, TM) {
       const l2 = txtL(L[1][0], bx0 + 90, L[1][1], 58, Math.max(l1.end + .1, wd('m1', 9) - .4), { lspeed: 95 }); ctxS.push(...l2);
       ctxS.push(...icon.cross(l2.x + 70, L[1][1] - 22, 90, l2.end + .08));
       const tE = wd('m2', 7) - lead - .1, ex = bx0 + 90 + latinWidth('volta 2 ·  ', 58);
-      ctxS.push(mk([[ex - 20, L[1][1] - 70], [ex + 120, L[1][1] - 92], [ex + 270, L[1][1] - 60], [ex + 255, L[1][1] + 26], [ex + 100, L[1][1] + 34], [ex - 30, L[1][1] + 6], [ex - 10, L[1][1] - 72]], { w: 7, color: 'inema' }, tE - .35, .5, true));
+      ctxS.push(mk([[ex - 20, L[1][1] - 70], [ex + 120, L[1][1] - 92], [ex + 270, L[1][1] - 60], [ex + 255, L[1][1] + 26], [ex + 100, L[1][1] + 34], [ex - 30, L[1][1] + 6], [ex - 10, L[1][1] - 72]], { w: 7, color: 'arckhe' }, tE - .35, .5, true));
       const l3 = txtL(L[2][0], bx0 + 90, L[2][1], 58, wd('m2', 3) - lead - .2, { lspeed: 95 }); ctxS.push(...l3);
-      ctxS.push(...icon.check(l3.x + 80, L[2][1] - 24, 110, l3.end + .08, 'inema'));
+      ctxS.push(...icon.check(l3.x + 80, L[2][1] - 24, 110, l3.end + .08, 'arckhe'));
       ctxS.push(...txtL('não repete o erro', bx0 + 90, 1230, 46, tE + .3, { lspeed: 110 }));
       box('ctx', 'CONTEXTO a memória de trabalho', ctxS.slice(0, 8), 1e9);
     } else {
@@ -244,10 +244,10 @@ export function build(W = 1920, H = 1080, TM) {
       const l2b = txtL('erro no arquivo', xs + 40, 830, cap, l2a.end + .05, { lspeed: 110 }); ctxS.push(...l2b);
       ctxS.push(...icon.cross(l2b.x + 50, 812, 70, l2b.end + .06));
       const tE = wd('m2', 7) - lead - .1, ex = xs + 40;
-      ctxS.push(mk([[ex - 20, 785], [ex + 60, 770], [ex + 125, 795], [ex + 118, 850], [ex + 40, 858], [ex - 25, 835], [ex - 14, 783]], { w: 7, color: 'inema' }, tE - .35, .45, true));
+      ctxS.push(mk([[ex - 20, 785], [ex + 60, 770], [ex + 125, 795], [ex + 118, 850], [ex + 40, 858], [ex - 25, 835], [ex - 14, 783]], { w: 7, color: 'arckhe' }, tE - .35, .45, true));
       const l3a = txtL('volta 3', xs, 960, cap, wd('m2', 3) - lead - .2, { lspeed: 95 }); ctxS.push(...l3a);
       const l3b = txtL('corrigiu', xs + 40, 1030, cap, l3a.end + .05, { lspeed: 110 }); ctxS.push(...l3b);
-      ctxS.push(...icon.check(l3b.x + 60, 1010, 90, l3b.end + .06, 'inema'));
+      ctxS.push(...icon.check(l3b.x + 60, 1010, 90, l3b.end + .06, 'arckhe'));
       ctxS.push(...txtL('não repete o erro', xs, 1190, 42, tE + .3, { lspeed: 110 }));
     }
   }
@@ -264,7 +264,7 @@ export function build(W = 1920, H = 1080, TM) {
       const xi = 4130, xt = 4290, R = [[690, 'objetivo cumprido', 3, 'check'], [910, 'limite: tempo · passos', 8, 'clock'], [1130, 'sua aprovação', 15, 'person']];
       R.forEach(([y, s, k, ic], i) => {
         const t = wd('p2', k) - lead - .35;
-        stopS.push(...icon[ic](xi, y - 24, 130, t, i === 0 ? 'inema' : 'white'));
+        stopS.push(...icon[ic](xi, y - 24, 130, t, i === 0 ? 'arckhe' : 'white'));
         stopS.push(...txtL(s, xt, y, 64, t + .3, { lspeed: i === 1 ? 110 : 85 }));
       });
     } else {
@@ -274,7 +274,7 @@ export function build(W = 1920, H = 1080, TM) {
       const xi = 4410, xt = 4530, cap = 52, R = [[630, ['objetivo', 'cumprido'], 3, 'check'], [900, ['limite: tempo', '· passos'], 8, 'clock'], [1170, ['sua', 'aprovação'], 15, 'person']];
       R.forEach(([y, ls, k, ic], i) => {
         const t = wd('p2', k) - lead - .35;
-        stopS.push(...icon[ic](xi, y + 10, 120, t, i === 0 ? 'inema' : 'white'));
+        stopS.push(...icon[ic](xi, y + 10, 120, t, i === 0 ? 'arckhe' : 'white'));
         const a = txtL(ls[0], xt, y, cap, t + .3, { lspeed: 100 }); stopS.push(...a);
         stopS.push(...txtL(ls[1], xt, y + 70, cap, a.end + .04, { lspeed: 100 }));
       });
@@ -296,23 +296,23 @@ export function build(W = 1920, H = 1080, TM) {
       const a = txtC('Chat responde.', C1, 420, 86, tf, { lspeed: 75 }); finS.push(...a);
       const cap = 112, w1_ = latinWidth('Agente ', cap), w2_ = latinWidth('executa.', cap), x0 = C1 - (w1_ + w2_) / 2;
       const b = txtL('Agente ', x0, 640, cap, wd('f1', 2) - lead, { lspeed: 60 }); finS.push(...b);
-      finS.push(...txtL('executa.', x0 + w1_, 640, cap, b.end + .02, { lspeed: 60, color: 'inema' }));
+      finS.push(...txtL('executa.', x0 + w1_, 640, cap, b.end + .02, { lspeed: 60, color: 'arckhe' }));
       const c = txtC('Tudo no', C1, 900, 72, wd('f2', 0) - lead, { lspeed: 70 }); finS.push(...c);
-      const d = txtC('INEMA.CLUB', C1, 1130, 170, wd('f2', 2) - lead - .1, { lspeed: 48, color: 'inema', lw: .08 }); finS.push(...d);
-      const wd2 = latinWidth('INEMA.CLUB', 170);
-      finS.push(mk([[C1 - wd2 / 2, 1180], [C1 + wd2 / 2, 1172]], { w: 9, color: 'inema' }, d.end + .05, .3));
-      box('fim', 'INEMA.CLUB', d);
+      const d = txtC('ARCKHé AI', C1, 1130, 170, wd('f2', 2) - lead - .1, { lspeed: 48, color: 'arckhe', lw: .08 }); finS.push(...d);
+      const wd2 = latinWidth('ARCKHé AI', 170);
+      finS.push(mk([[C1 - wd2 / 2, 1180], [C1 + wd2 / 2, 1172]], { w: 9, color: 'arckhe' }, d.end + .05, .3));
+      box('fim', 'ARCKHé AI', d);
     } else {
       const a = txtC('Chat', C1, 330, 90, tf, { lspeed: 70 }); finS.push(...a);
       const a2 = txtC('responde.', C1, 450, 90, a.end + .02, { lspeed: 75 }); finS.push(...a2);
       const b = txtC('Agente', C1, 640, 104, wd('f1', 2) - lead, { lspeed: 60 }); finS.push(...b);
-      finS.push(...txtC('executa.', C1, 780, 104, b.end + .02, { lspeed: 60, color: 'inema' }));
+      finS.push(...txtC('executa.', C1, 780, 104, b.end + .02, { lspeed: 60, color: 'arckhe' }));
       finS.push(...txtC('Tudo no', C1, 980, 70, wd('f2', 0) - lead, { lspeed: 70 }));
-      const cap = fit('INEMA.CLUB', 130, 860);
-      const d = txtC('INEMA.CLUB', C1, 1160, cap, wd('f2', 2) - lead - .1, { lspeed: 48, color: 'inema', lw: .08 }); finS.push(...d);
-      const wd2 = latinWidth('INEMA.CLUB', cap);
-      finS.push(mk([[C1 - wd2 / 2, 1205], [C1 + wd2 / 2, 1198]], { w: 9, color: 'inema' }, d.end + .05, .3));
-      box('fim', 'INEMA.CLUB', d);
+      const cap = fit('ARCKHé AI', 130, 860);
+      const d = txtC('ARCKHé AI', C1, 1160, cap, wd('f2', 2) - lead - .1, { lspeed: 48, color: 'arckhe', lw: .08 }); finS.push(...d);
+      const wd2 = latinWidth('ARCKHé AI', cap);
+      finS.push(mk([[C1 - wd2 / 2, 1205], [C1 + wd2 / 2, 1198]], { w: 9, color: 'arckhe' }, d.end + .05, .3));
+      box('fim', 'ARCKHé AI', d);
     }
   }
   add(finS, null);

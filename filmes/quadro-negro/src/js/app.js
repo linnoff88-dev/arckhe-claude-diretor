@@ -89,7 +89,7 @@ function frame(t) {
   return c;
 }
 
-// ───────── legenda: palavra a palavra, discreta, Sora 700; a palavra dita em amarelo INEMA
+// ───────── legenda: palavra a palavra, discreta, Sora 700; a palavra dita em amarelo ARCKHé AI
 await document.fonts.load('40px Sora');
 const sc = document.getElementById('s'); sc.width = W; sc.height = H; const sx = sc.getContext('2d');
 const POR = H > W, FS = POR ? 50 : 40, BY = POR ? Math.round(H * .80) : H - 64;
@@ -105,7 +105,7 @@ function subtitle(t) {
   sx.globalAlpha = a * .55; sx.fillStyle = '#0c0c10'; sx.beginPath(); sx.roundRect(x0 - px, BY - FS - py + 6, tw + 2 * px, FS + 2 * py, 12); sx.fill();
   sx.globalAlpha = a; let x = x0;
   q.words.forEach((w, i) => {
-    sx.fillStyle = t >= w.t0 && t < (q.words[i + 1]?.t0 ?? q.t1) ? '#FACC15' : '#f2f0ea';
+    sx.fillStyle = t >= w.t0 && t < (q.words[i + 1]?.t0 ?? q.t1) ? '#6C67BD' : '#f2f0ea';
     sx.fillText(w.w, x, BY); x += ws[i] + sp;
   });
   sx.globalAlpha = 1;

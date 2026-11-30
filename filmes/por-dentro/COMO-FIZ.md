@@ -1,12 +1,12 @@
 # Como fiz — série "Como funciona por dentro" (reels 9:16 em 3D, só código)
 
 Dois episódios: **1 · Seu coração por dentro** (`coracao/`, 44,9 s) e **2 · Motor a jato por dentro** (`motor-jato/`, 50,0 s).
-Motor: [reel-ciencia-3d](https://github.com/inematds/reel-ciencia-3d) (HyperFrames + Three.js, voz local do Nei presa à palavra).
+Motor: [reel-ciencia-3d](https://github.com/linnoff88-dev/reel-ciencia-3d) (HyperFrames + Three.js, voz local do Nei presa à palavra).
 Nada de IA de imagem ou vídeo: os modelos 3D são construídos em código (esfera deformada, tornos, tubos, pás torcidas).
 
 ## Pré-requisitos
 - `~/projetos/reel-ciencia-3d` (ferramentas `voz.py`, `montar.py`, `mezcla.py`, `preparar.py` e a pasta `motor/`).
-- Chatterbox + Whisper do inemavox (voz `nei`), Node 22, ffmpeg.
+- Chatterbox + Whisper do arckhevox (voz `nei`), Node 22, ffmpeg.
 - O motor **não foi alterado**: cada episódio usa `--projeto <pasta>` e tem a sua camada própria em `js/`.
 
 ## O processo, do início ao fim
@@ -17,7 +17,7 @@ Nada de IA de imagem ou vídeo: os modelos 3D são construídos em código (esfe
 3. ⚙️ **Voz** (GPU, ~9 min cada):
    ```bash
    cd ~/projetos/reel-ciencia-3d
-   P=~/projetos/claude-diretor/filmes/por-dentro/coracao      # ou motor-jato
+   P=~/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao      # ou motor-jato
    python3 ferramentas/voz.py --projeto $P $P/roteiro.json
    ```
    Aviso de semelhança < 0,80 por causa de algarismo ("7 .500") é falso alarme; nome próprio ouvido errado (GE9X → "Genovex") **não**: tirei o nome da fala e deixei só na tela.
@@ -35,7 +35,7 @@ Nada de IA de imagem ou vídeo: os modelos 3D são construídos em código (esfe
    systemd-run --user --scope -p MemoryMax=24G npx --yes hyperframes render --output renders/<id>.mp4 --workers 4
    ```
 10. 🤖 Quadros do MP4 de verdade (`ffmpeg -ss <t> -i renders/<id>.mp4 -frames:v 1 q.png`), olhar, publicar.
-11. ⚙️ Publicar: `yt-pubx publicar <mp4> --contexto "…" --canal lives3 --dry-run` → `--plano <pasta>/plano.json` (short vertical sai sem thumb); `MARCA=FTD REDES=instagram,tiktok ~/projetos/metricool-inematds/publicar.sh <mp4> social-<id>.txt inematds/reel-ciencia-3d`; links no inemaytbot.
+11. ⚙️ Publicar: `yt-pubx publicar <mp4> --contexto "…" --canal lives3 --dry-run` → `--plano <pasta>/plano.json` (short vertical sai sem thumb); `MARCA=FTD REDES=instagram,tiktok ~/projetos/metricool-linnoff88-dev/publicar.sh <mp4> social-<id>.txt linnoff88-dev/reel-ciencia-3d`; links no arckheytbot.
 
 ## Como cada modelo foi feito
 **Coração** (`coracao/js/mundo.js`)

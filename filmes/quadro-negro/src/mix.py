@@ -1,7 +1,7 @@
 """Som do filme -> out/mix_<tag>.wav (48 kHz estéreo, exatamente DUR s).
 uso: python3 mix.py <events.json> <voz.wav> <saida.wav>
 Voz do Nei (Chatterbox local) na frente; giz real (gravações CC0/CC BY cortadas em grãos, foley/lib) bem baixo, um
-grão por traço; apagador = passe de feltro; tom de sala quase inaudível. Sem música, sem whoosh (regra INEMA D7)."""
+grão por traço; apagador = passe de feltro; tom de sala quase inaudível. Sem música, sem whoosh (regra ARCKHé AI D7)."""
 import sys, os, json
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, resample_poly
@@ -56,7 +56,7 @@ def chalk(d, soft=False):
 for e in ev:
     if e['type'] != 'chalk' or e['t'] < 0: continue
     lv = float(np.clip(.35 + e['len'] / 900, .35, 1.0))
-    add(fx, chalk(e['d'], e['color'] == 'inema') * lv, e['t'], .055, e['pan'])
+    add(fx, chalk(e['d'], e['color'] == 'arckhe') * lv, e['t'], .055, e['pan'])
     if rng.random() < .5:
         add(fx, fade(grain(taps[rng.integers(len(taps))]), .002, .03) * .02 * lv, e['t'] - .004, 1.0, e['pan'])
 

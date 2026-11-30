@@ -38,7 +38,7 @@
   {
    "id": "fecho",
    "bloque": "b3",
-   "texto": "Tá tudo no INEMA.CLUB.",
+   "texto": "Tá tudo no ARCKHé AI.",
    "inicio": 14.0,
    "fin": 15.31
   }
@@ -123,7 +123,7 @@
    "frase": "fecho"
   },
   {
-   "texto": "INEMA.CLUB.",
+   "texto": "ARCKHé AI.",
    "inicio": 14.686,
    "fin": 15.31,
    "frase": "fecho"

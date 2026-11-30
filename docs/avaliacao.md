@@ -1,6 +1,6 @@
 # Avaliação: openfilm, brag e manimgx (07/11/2026)
 
-Os três foram clonados em `~/projetos/diretor-repos/` e lidos (README, skills, estrutura). Nada foi instalado nem renderizado ainda — a avaliação é de leitura. Comparação com o que o INEMA já usa: **hyperframes** (HTML → vídeo, motor-base) e **video-codigo** (HTML/Canvas → MP4 com voz local presa à palavra).
+Os três foram clonados em `~/projetos/diretor-repos/` e lidos (README, skills, estrutura). Nada foi instalado nem renderizado ainda — a avaliação é de leitura. Comparação com o que o ARCKHé AI já usa: **hyperframes** (HTML → vídeo, motor-base) e **video-codigo** (HTML/Canvas → MP4 com voz local presa à palavra).
 
 ## openfilm/openfilm — 5,2k★, MIT
 
@@ -16,13 +16,13 @@ Os três foram clonados em `~/projetos/diretor-repos/` e lidos (README, skills, 
 
 **Comparado ao hyperframes / video-codigo.** É uma camada de **direção** em cima do hyperframes, focada num caso só: "acabei, quero mostrar". Nossas skills de vídeo fazem explicativo e reel; nenhuma lê o repositório e decide sozinha o gancho e os destaques.
 
-**Vale adotar?** **Sim — vídeo de lançamento de cada guia INEMA.** Todo projeto novo tem repo + guia; rodar `/brag-slim --format vertical` na pasta do projeto, com as regras do kit (preto + #FACC15, Sora, sem whoosh), daria um short de lançamento por guia sem roteiro manual. Passo seguinte: piloto num guia já publicado e comparar com o explicavideo que fizemos do mesmo projeto.
+**Vale adotar?** **Sim — vídeo de lançamento de cada guia ARCKHé AI.** Todo projeto novo tem repo + guia; rodar `/brag-slim --format vertical` na pasta do projeto, com as regras do kit (preto + #FACC15, Sora, sem whoosh), daria um short de lançamento por guia sem roteiro manual. Passo seguinte: piloto num guia já publicado e comparar com o explicavideo que fizemos do mesmo projeto.
 
 ## academa-labs/manimgx — 2,6k★, MIT
 
 **O que é.** Motor de animação matemática e 3D com a **API do Manim Community**, mas renderizado em Rust + wgpu: o README mede 36 s de vídeo em 3 s (90× o Manim CE). `pip install manimgx` (Python 3.13+) traz fontes, Typst/LaTeX e o encoder; no Linux, sem GPU, usa o lavapipe (Vulkan em CPU) que vem junto. Roda também no navegador (Pyodide + WebGPU). Traz skill própria (`skills/manimgx`) que ensina o agente a montar a cena, inspecionar o layout e exportar.
 
-**Comparado ao hyperframes / video-codigo.** Não concorre: resolve o que HTML faz mal — fórmula, gráfico de função, geometria, 3D com iluminação física (materiais PBR, oclusão, bloom). No INEMA, o mais próximo é o reel-ciencia-3d (Three.js via hyperframes), que é melhor para objetos e órgãos; manimgx é melhor para matemática e física abstrata.
+**Comparado ao hyperframes / video-codigo.** Não concorre: resolve o que HTML faz mal — fórmula, gráfico de função, geometria, 3D com iluminação física (materiais PBR, oclusão, bloom). No ARCKHé AI, o mais próximo é o reel-ciencia-3d (Three.js via hyperframes), que é melhor para objetos e órgãos; manimgx é melhor para matemática e física abstrata.
 
 **Vale adotar?** **Sim, para aulas de matemática/física e cenas 3D abstratas** (campos, órbitas, Fourier). Risco a conferir: rodar em ARM64 (spark-922b) e o desempenho do lavapipe em CPU — testar uma cena de 5 s antes de qualquer plano maior. A saída (MP4) entra no explicavideos/video-codigo como plano, com a narração local por cima.
 
@@ -31,5 +31,5 @@ Os três foram clonados em `~/projetos/diretor-repos/` e lidos (README, skills, 
 | Repo | Adotar? | Para quê |
 |---|---|---|
 | openfilm | sim, como editor | ajuste manual de filme pronto + folha de quadros |
-| brag | sim | short de lançamento de cada guia INEMA |
+| brag | sim | short de lançamento de cada guia ARCKHé AI |
 | manimgx | sim, após teste em ARM | matemática, física e 3D abstrato |

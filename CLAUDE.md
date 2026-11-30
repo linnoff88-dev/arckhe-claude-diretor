@@ -4,9 +4,9 @@ Catálogo + recomendador de ferramentas de vídeo feito por código com agente (
 
 ## Conta e publicação
 
-- Conta GitHub: **inematds**. Autor de todo commit: `inematds <inematds@gmail.com>` (conferir `git config user.email` antes de commitar).
-- Repo público `inematds/claude-diretor`; GitHub Pages na `main`, raiz. Guia (quando houver) vai em `guia/index.html`.
-- Publicar = commit + push. Nada de API paga; voz sempre local (Chatterbox via inemavox).
+- Conta GitHub: **linnoff88-dev**. Autor de todo commit: `linnoff88-dev <linnoff88-dev@gmail.com>` (conferir `git config user.email` antes de commitar).
+- Repo público `linnoff88-dev/claude-diretor`; GitHub Pages na `main`, raiz. Guia (quando houver) vai em `guia/index.html`.
+- Publicar = commit + push. Nada de API paga; voz sempre local (Chatterbox via arckhevox).
 
 ## Estrutura
 
@@ -15,7 +15,7 @@ Catálogo + recomendador de ferramentas de vídeo feito por código com agente (
 - `instalar.sh` — clona em `${DIRETOR_DIR:-~/diretor-repos}`; deps só com `--com-deps`; `so_estudo` nunca clona.
 - `prompts/` — 3 prompts por tipo, em PT, adaptados (não copiados).
 - `filmes/` — filmes de exemplo; saídas pesadas (mp4 em `saida/`, frames, node_modules) ficam fora do git.
-- README em PT/EN/ES: traduções via `~/projetos/wifi/scripts/inema-traduz`. Manter a seção "O processo, do início ao fim" atualizada no mesmo commit que mudar o fluxo.
+- README em PT/EN/ES: traduções via `~/projetos/wifi/scripts/arckhe-traduz`. Manter a seção "O processo, do início ao fim" atualizada no mesmo commit que mudar o fluxo.
 
 ## Regras
 

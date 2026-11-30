@@ -63,7 +63,7 @@ export const CFG = { deposit: null };
 let SEED = 11;
 export const COLORS = {
   white: [.95, .94, .90], kid: [.98, .90, .58], blue: [.45, .72, .99], orange: [1.0, .56, .26],
-  red: [.98, .40, .36], amber: [1.0, .64, .32], yellow: [.99, .87, .45], green: [.55, .85, .52], violet: [.74, .60, .97], cyan: [.47, .86, .90], inema: [.99, .83, .20],
+  red: [.98, .40, .36], amber: [1.0, .64, .32], yellow: [.99, .87, .45], green: [.55, .85, .52], violet: [.74, .60, .97], cyan: [.47, .86, .90], arckhe: [.99, .83, .20],
 };
 export class Stroke {
   // pts [[x,y],...] board units. o: { w (half width, units), color, kind 'line'|'side'|'dot'|'write',

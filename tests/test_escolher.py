@@ -17,7 +17,7 @@ FERR = escolher.carregar()
 class TestRepos(unittest.TestCase):
     def test_campos_obrigatorios(self):
         campos = {"nome", "repo", "url", "estrelas", "licenca", "stack", "tipos", "resolve",
-                  "peso", "gpu", "voz", "instalar", "observacoes", "inema", "so_estudo", "grupo"}
+                  "peso", "gpu", "voz", "instalar", "observacoes", "arckhe", "so_estudo", "grupo"}
         for f in FERR:
             self.assertTrue(campos <= set(f), f"{f.get('nome')}: faltam {campos - set(f)}")
             self.assertIn(f["gpu"], ("nao", "opcional", "sim"))
@@ -35,8 +35,8 @@ class TestRepos(unittest.TestCase):
     def test_inclui_os_grupos(self):
         repos = {f["repo"] for f in FERR}
         for r in ("lemomo-ai/lemo-opuscar", "heygen-com/hyperframes", "latent-spaces/brag",
-                  "openfilm/openfilm", "academa-labs/manimgx", "inematds/video-codigo",
-                  "inematds/reel-ciencia-3d", "3b1b/manim"):
+                  "openfilm/openfilm", "academa-labs/manimgx", "linnoff88-dev/video-codigo",
+                  "linnoff88-dev/reel-ciencia-3d", "3b1b/manim"):
             self.assertIn(r, repos)
 
 
@@ -86,8 +86,8 @@ class TestRecomendar(unittest.TestCase):
         recs = self._checa("explicativo", voz="sim")
         self.assertIn(recs[0]["nome"], ("hyperframes", "video-codigo", "lemo-opuscar"))
 
-    def test_estilo_cinema(self):
-        recs = self._checa("estilo-cinema")
+    def test_estilo_carckhe(self):
+        recs = self._checa("estilo-carckhe")
         self.assertEqual(recs[0]["nome"], "lemo-opuscar")
 
     def test_ciencia_3d(self):

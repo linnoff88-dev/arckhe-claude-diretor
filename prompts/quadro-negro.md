@@ -1,4 +1,4 @@
-# Quadro-negro / quadro branco (matemática e estilo de cinema)
+# Quadro-negro / quadro branco (matemática e estilo de carckhe)
 
 ## 1. Aula no quadro-negro
 

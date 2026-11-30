@@ -1,6 +1,6 @@
-// inema.js — "A luz do Lumi" (reel 9:16, 17.6 s). Storyboard in STORYBOARD.md.
+// arckhe.js — "A luz do Lumi" (reel 9:16, 17.6 s). Storyboard in STORYBOARD.md.
 // A dark room, an unlit bulb and a chained-up book (0–4.6) → the idea: Lumi lights up and the lock pops open (4.6–8.6)
-// → courses, guides and videos fly out of the book, a graduation cap lands (8.6–13.4) → the INEMA.CLUB sign, goodbye,
+// → courses, guides and videos fly out of the book, a graduation cap lands (8.6–13.4) → the ARCKHé AI sign, goodbye,
 // bulb-shaped iris on the light (13.4–17.6). Voice timings come from assets/tiempos.js (window.TIEMPOS, film time).
 (() => {
   const FONT = px => `${px}px "MontBlack", sans-serif`;
@@ -9,9 +9,9 @@
   const WORDS = (window.TIEMPOS && window.TIEMPOS.palabras) || [];
   const wt = (txt, d) => { const w = WORDS.find(p => p.texto.toLowerCase().startsWith(txt.toLowerCase())); return w ? w.inicio : d; };
   const TW = { cursos: wt('Cursos', 9.2), guias: wt('guias', 9.86), videos: wt('vídeos', 10.84), tudo: wt('Tudo', 11.74), aberto: wt('aberto', 12.4),
-               ta: wt('Tá', 14.0), tudo2: 14.19, no: wt('no', 14.5), club: wt('INEMA', 14.69) };
+               ta: wt('Tá', 14.0), tudo2: 14.19, no: wt('no', 14.5), club: wt('ARCKHé AI', 14.69) };
 
-  // ---- captions (reel rule: Montserrat Black, dark outline, keyword in #FACC15), screen space ----
+  // ---- captions (reel rule: Montserrat Black, dark outline, keyword in #6C67BD), screen space ----
   const cap = (txt, y, size, col, age, o = {}) => letter(txt, W / 2, y, size, col, { font: FONT(size), stroke: '#0c0c10', screen: true, pop: age * 5, ...o });
 
   // ---- props ----
@@ -224,7 +224,7 @@
     if (lt > dur - .35) { flushLetters(); const k = easeIn(seg(lt, dur - .35, dur)); irisShape(bulbPts(head[0], head[1], lerp(1500, 0, k) + 1), DEEP); }
   }
 
-  // ======================= D · 13.4–17.6: INEMA.CLUB =======================
+  // ======================= D · 13.4–17.6: ARCKHé AI =======================
   function shotD(t, lt, dur) {
     const G = 1580, u = 44, lx = 540, t0 = 13.4, c = lt + t0;
     camBegin(540, 960 - 6 * lt, 1.0 + .012 * lt);
@@ -233,7 +233,7 @@
     paint(rectPts(-300, 1590, W + 600, 900), { wash: '#1C1A24', ink: null });
     inkLine([[-200, 1592], [W / 2, 1588], [W + 200, 1594]], .7, '#34313F', 'inkfine', .3);
     openBook(lx, G + 10, 520, 'openD');
-    // the sign rises on the word "INEMA.CLUB"
+    // the sign rises on the word "ARCKHé AI"
     const sk = backOut(seg(c, TW.club - .3, TW.club + .1)), sy = lerp(1500, 820, sk);
     if (sk > 0.001) {
       boilSeed('sign');
@@ -245,7 +245,7 @@
     lumi(lx, G, u, { ...mood, lit: 1, cap: 1, boilKey: 'D' });
     const head = toScreen(lx, G - 8.2 * u), signS = toScreen(lx, sy);
     camEnd();
-    if (sk > 0.001) letter('INEMA.CLUB', signS[0], signS[1] + 6, 112, '#14141A', { font: FONT(112), screen: true, ink: false, pop: 1 });
+    if (sk > 0.001) letter('ARCKHé AI', signS[0], signS[1] + 6, 112, '#14141A', { font: FONT(112), screen: true, ink: false, pop: 1 });
     if (c >= TW.ta) cap(c < TW.tudo2 ? 'TÁ' : c < TW.no ? 'TÁ TUDO' : 'TÁ TUDO NO', 520, 96, CREAM, c < TW.tudo2 ? c - TW.ta : 1);
     if (lt < .35) { flushLetters(); irisShape(bulbPts(head[0], head[1], lerp(0, 1500, easeIn(seg(lt, 0, .35))) + 1), DEEP); }
     const e0 = dur - .75;

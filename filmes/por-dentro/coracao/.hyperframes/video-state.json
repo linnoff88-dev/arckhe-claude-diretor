@@ -449,7 +449,7 @@
       {
         "id": "8422ae10-34a0-4fd7-b0dc-a5e4a3eee75f",
         "scope": "project",
-        "report": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/.hyperframes/artifacts/checks/8422ae10-34a0-4fd7-b0dc-a5e4a3eee75f.json",
+        "report": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/.hyperframes/artifacts/checks/8422ae10-34a0-4fd7-b0dc-a5e4a3eee75f.json",
         "metadata": {
           "ok": false,
           "browserSkipped": false,
@@ -476,7 +476,7 @@
       {
         "id": "c27ed5aa-8ada-4825-8731-48dc0517db5f",
         "scope": "project",
-        "report": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/.hyperframes/artifacts/checks/c27ed5aa-8ada-4825-8731-48dc0517db5f.json",
+        "report": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/.hyperframes/artifacts/checks/c27ed5aa-8ada-4825-8731-48dc0517db5f.json",
         "metadata": {
           "ok": false,
           "browserSkipped": false,
@@ -512,7 +512,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-00-at-0s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-00-at-0s.png",
         "time": 0,
         "metadata": {
           "width": 1080,
@@ -532,7 +532,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-01-at-4s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-01-at-4s.png",
         "time": 4,
         "metadata": {
           "width": 1080,
@@ -552,7 +552,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-2",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-02-at-8.5s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-02-at-8.5s.png",
         "time": 8.5,
         "metadata": {
           "width": 1080,
@@ -572,7 +572,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-3",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-03-at-13s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-03-at-13s.png",
         "time": 13,
         "metadata": {
           "width": 1080,
@@ -592,7 +592,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-4",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-04-at-17.5s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-04-at-17.5s.png",
         "time": 17.5,
         "metadata": {
           "width": 1080,
@@ -612,7 +612,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-5",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-05-at-22s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-05-at-22s.png",
         "time": 22,
         "metadata": {
           "width": 1080,
@@ -632,7 +632,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-6",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-06-at-28s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-06-at-28s.png",
         "time": 28,
         "metadata": {
           "width": 1080,
@@ -652,7 +652,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-7",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-07-at-33s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-07-at-33s.png",
         "time": 33,
         "metadata": {
           "width": 1080,
@@ -672,7 +672,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-8",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-08-at-37.5s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-08-at-37.5s.png",
         "time": 37.5,
         "metadata": {
           "width": 1080,
@@ -692,7 +692,7 @@
       {
         "scope": "full",
         "id": "4686bb1f-de6e-4f88-ac78-c7ae3a2c2dd9-9",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills/frame-09-at-44.5s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills/frame-09-at-44.5s.png",
         "time": 44.5,
         "metadata": {
           "width": 1080,
@@ -712,7 +712,7 @@
       {
         "scope": "full",
         "id": "e0a6c2cf-f333-4144-8c81-fb70875324da-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills2/frame-00-at-0s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills2/frame-00-at-0s.png",
         "time": 0,
         "metadata": {
           "width": 1080,
@@ -732,7 +732,7 @@
       {
         "scope": "full",
         "id": "e0a6c2cf-f333-4144-8c81-fb70875324da-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills2/frame-01-at-13s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills2/frame-01-at-13s.png",
         "time": 13,
         "metadata": {
           "width": 1080,
@@ -752,7 +752,7 @@
       {
         "scope": "full",
         "id": "e0a6c2cf-f333-4144-8c81-fb70875324da-2",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills2/frame-02-at-24s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills2/frame-02-at-24s.png",
         "time": 24,
         "metadata": {
           "width": 1080,
@@ -772,7 +772,7 @@
       {
         "scope": "full",
         "id": "e0a6c2cf-f333-4144-8c81-fb70875324da-3",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills2/frame-03-at-37.5s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills2/frame-03-at-37.5s.png",
         "time": 37.5,
         "metadata": {
           "width": 1080,
@@ -792,7 +792,7 @@
       {
         "scope": "full",
         "id": "eafde02a-e0a6-4405-9193-9ff8fdfce44f-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills3/frame-00-at-13s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills3/frame-00-at-13s.png",
         "time": 13,
         "metadata": {
           "width": 1080,
@@ -812,7 +812,7 @@
       {
         "scope": "full",
         "id": "eafde02a-e0a6-4405-9193-9ff8fdfce44f-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills3/frame-01-at-28s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills3/frame-01-at-28s.png",
         "time": 28,
         "metadata": {
           "width": 1080,
@@ -832,7 +832,7 @@
       {
         "scope": "full",
         "id": "eafde02a-e0a6-4405-9193-9ff8fdfce44f-2",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills3/frame-02-at-33s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills3/frame-02-at-33s.png",
         "time": 33,
         "metadata": {
           "width": 1080,
@@ -852,7 +852,7 @@
       {
         "scope": "full",
         "id": "eafde02a-e0a6-4405-9193-9ff8fdfce44f-3",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/stills3/frame-03-at-37.8s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/stills3/frame-03-at-37.8s.png",
         "time": 37.8,
         "metadata": {
           "width": 1080,
@@ -875,7 +875,7 @@
     "latest": {
       "id": "c8854b80-1e17-469f-ad21-a256ffb2ad97",
       "completedAt": 1794068236268,
-      "output": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/coracao/renders/coracao-por-dentro.mp4",
+      "output": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/coracao/renders/coracao-por-dentro.mp4",
       "status": "completed",
       "revision": "364ade78-9173-4d2c-817b-aa0f4b3b5876"
     },

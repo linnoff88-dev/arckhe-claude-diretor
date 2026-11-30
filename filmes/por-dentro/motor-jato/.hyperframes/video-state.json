@@ -804,7 +804,7 @@
       {
         "id": "49281801-9e5c-41ec-8ff2-811fe016a1ce",
         "scope": "project",
-        "report": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/.hyperframes/artifacts/checks/49281801-9e5c-41ec-8ff2-811fe016a1ce.json",
+        "report": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/.hyperframes/artifacts/checks/49281801-9e5c-41ec-8ff2-811fe016a1ce.json",
         "metadata": {
           "ok": true,
           "browserSkipped": false,
@@ -840,7 +840,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-00-at-0s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-00-at-0s.png",
         "time": 0,
         "metadata": {
           "width": 1080,
@@ -860,7 +860,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-01-at-6s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-01-at-6s.png",
         "time": 6,
         "metadata": {
           "width": 1080,
@@ -880,7 +880,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-2",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-02-at-14s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-02-at-14s.png",
         "time": 14,
         "metadata": {
           "width": 1080,
@@ -900,7 +900,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-3",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-03-at-20s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-03-at-20s.png",
         "time": 20,
         "metadata": {
           "width": 1080,
@@ -920,7 +920,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-4",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-04-at-26s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-04-at-26s.png",
         "time": 26,
         "metadata": {
           "width": 1080,
@@ -940,7 +940,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-5",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-05-at-31s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-05-at-31s.png",
         "time": 31,
         "metadata": {
           "width": 1080,
@@ -960,7 +960,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-6",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-06-at-37s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-06-at-37s.png",
         "time": 37,
         "metadata": {
           "width": 1080,
@@ -980,7 +980,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-7",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-07-at-42s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-07-at-42s.png",
         "time": 42,
         "metadata": {
           "width": 1080,
@@ -1000,7 +1000,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-8",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-08-at-46s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-08-at-46s.png",
         "time": 46,
         "metadata": {
           "width": 1080,
@@ -1020,7 +1020,7 @@
       {
         "scope": "full",
         "id": "e8f7ce39-d355-4b5b-a488-3c747f4bbec6-9",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills/frame-09-at-49s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills/frame-09-at-49s.png",
         "time": 49,
         "metadata": {
           "width": 1080,
@@ -1040,7 +1040,7 @@
       {
         "scope": "full",
         "id": "50d93792-2a96-44dc-a8c6-b18adf1f4b54-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-00-at-0s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-00-at-0s.png",
         "time": 0,
         "metadata": {
           "width": 1080,
@@ -1060,7 +1060,7 @@
       {
         "scope": "full",
         "id": "50d93792-2a96-44dc-a8c6-b18adf1f4b54-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-01-at-6s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-01-at-6s.png",
         "time": 6,
         "metadata": {
           "width": 1080,
@@ -1080,7 +1080,7 @@
       {
         "scope": "full",
         "id": "50d93792-2a96-44dc-a8c6-b18adf1f4b54-2",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-02-at-14s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-02-at-14s.png",
         "time": 14,
         "metadata": {
           "width": 1080,
@@ -1100,7 +1100,7 @@
       {
         "scope": "full",
         "id": "50d93792-2a96-44dc-a8c6-b18adf1f4b54-3",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-03-at-20s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-03-at-20s.png",
         "time": 20,
         "metadata": {
           "width": 1080,
@@ -1120,7 +1120,7 @@
       {
         "scope": "full",
         "id": "50d93792-2a96-44dc-a8c6-b18adf1f4b54-4",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-04-at-26s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-04-at-26s.png",
         "time": 26,
         "metadata": {
           "width": 1080,
@@ -1140,7 +1140,7 @@
       {
         "scope": "full",
         "id": "50d93792-2a96-44dc-a8c6-b18adf1f4b54-5",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-05-at-31s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-05-at-31s.png",
         "time": 31,
         "metadata": {
           "width": 1080,
@@ -1160,7 +1160,7 @@
       {
         "scope": "full",
         "id": "50d93792-2a96-44dc-a8c6-b18adf1f4b54-6",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-06-at-37s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-06-at-37s.png",
         "time": 37,
         "metadata": {
           "width": 1080,
@@ -1180,7 +1180,7 @@
       {
         "scope": "full",
         "id": "50d93792-2a96-44dc-a8c6-b18adf1f4b54-7",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-07-at-42s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-07-at-42s.png",
         "time": 42,
         "metadata": {
           "width": 1080,
@@ -1200,7 +1200,7 @@
       {
         "scope": "full",
         "id": "50d93792-2a96-44dc-a8c6-b18adf1f4b54-8",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-08-at-46s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills2/frame-08-at-46s.png",
         "time": 46,
         "metadata": {
           "width": 1080,
@@ -1220,7 +1220,7 @@
       {
         "scope": "full",
         "id": "7c741a03-9254-49eb-b82b-73a60615bbdc-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-00-at-0s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-00-at-0s.png",
         "time": 0,
         "metadata": {
           "width": 1080,
@@ -1240,7 +1240,7 @@
       {
         "scope": "full",
         "id": "7c741a03-9254-49eb-b82b-73a60615bbdc-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-01-at-8s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-01-at-8s.png",
         "time": 8,
         "metadata": {
           "width": 1080,
@@ -1260,7 +1260,7 @@
       {
         "scope": "full",
         "id": "7c741a03-9254-49eb-b82b-73a60615bbdc-2",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-02-at-20s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-02-at-20s.png",
         "time": 20,
         "metadata": {
           "width": 1080,
@@ -1280,7 +1280,7 @@
       {
         "scope": "full",
         "id": "7c741a03-9254-49eb-b82b-73a60615bbdc-3",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-03-at-26s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-03-at-26s.png",
         "time": 26,
         "metadata": {
           "width": 1080,
@@ -1300,7 +1300,7 @@
       {
         "scope": "full",
         "id": "7c741a03-9254-49eb-b82b-73a60615bbdc-4",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-04-at-31s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-04-at-31s.png",
         "time": 31,
         "metadata": {
           "width": 1080,
@@ -1320,7 +1320,7 @@
       {
         "scope": "full",
         "id": "7c741a03-9254-49eb-b82b-73a60615bbdc-5",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-05-at-37s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-05-at-37s.png",
         "time": 37,
         "metadata": {
           "width": 1080,
@@ -1340,7 +1340,7 @@
       {
         "scope": "full",
         "id": "7c741a03-9254-49eb-b82b-73a60615bbdc-6",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-06-at-42.5s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills3/frame-06-at-42.5s.png",
         "time": 42.5,
         "metadata": {
           "width": 1080,
@@ -1360,7 +1360,7 @@
       {
         "scope": "full",
         "id": "3702a864-6a68-4ea4-9b29-e2246fbddf02-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills4/frame-00-at-17s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills4/frame-00-at-17s.png",
         "time": 17,
         "metadata": {
           "width": 1080,
@@ -1380,7 +1380,7 @@
       {
         "scope": "full",
         "id": "3702a864-6a68-4ea4-9b29-e2246fbddf02-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills4/frame-01-at-26s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills4/frame-01-at-26s.png",
         "time": 26,
         "metadata": {
           "width": 1080,
@@ -1400,7 +1400,7 @@
       {
         "scope": "full",
         "id": "3702a864-6a68-4ea4-9b29-e2246fbddf02-2",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills4/frame-02-at-35s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills4/frame-02-at-35s.png",
         "time": 35,
         "metadata": {
           "width": 1080,
@@ -1420,7 +1420,7 @@
       {
         "scope": "full",
         "id": "3702a864-6a68-4ea4-9b29-e2246fbddf02-3",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills4/frame-03-at-42.5s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills4/frame-03-at-42.5s.png",
         "time": 42.5,
         "metadata": {
           "width": 1080,
@@ -1440,7 +1440,7 @@
       {
         "scope": "full",
         "id": "b79a5568-7e43-467e-bb65-7adde698fd18-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills5/frame-00-at-17s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills5/frame-00-at-17s.png",
         "time": 17,
         "metadata": {
           "width": 1080,
@@ -1460,7 +1460,7 @@
       {
         "scope": "full",
         "id": "b79a5568-7e43-467e-bb65-7adde698fd18-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills5/frame-01-at-42.5s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills5/frame-01-at-42.5s.png",
         "time": 42.5,
         "metadata": {
           "width": 1080,
@@ -1480,7 +1480,7 @@
       {
         "scope": "full",
         "id": "b79a5568-7e43-467e-bb65-7adde698fd18-2",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills5/frame-02-at-49.3s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills5/frame-02-at-49.3s.png",
         "time": 49.3,
         "metadata": {
           "width": 1080,
@@ -1500,7 +1500,7 @@
       {
         "scope": "full",
         "id": "dfa72eca-0568-4478-8151-ea734f00fadd-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills6/frame-00-at-8s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills6/frame-00-at-8s.png",
         "time": 8,
         "metadata": {
           "width": 1080,
@@ -1520,7 +1520,7 @@
       {
         "scope": "full",
         "id": "dfa72eca-0568-4478-8151-ea734f00fadd-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills6/frame-01-at-15s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills6/frame-01-at-15s.png",
         "time": 15,
         "metadata": {
           "width": 1080,
@@ -1540,7 +1540,7 @@
       {
         "scope": "full",
         "id": "1d6c59b4-8e51-4ccf-abb4-2abd5f435617-0",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills7/frame-00-at-6s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills7/frame-00-at-6s.png",
         "time": 6,
         "metadata": {
           "width": 1080,
@@ -1560,7 +1560,7 @@
       {
         "scope": "full",
         "id": "1d6c59b4-8e51-4ccf-abb4-2abd5f435617-1",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills7/frame-01-at-9s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills7/frame-01-at-9s.png",
         "time": 9,
         "metadata": {
           "width": 1080,
@@ -1580,7 +1580,7 @@
       {
         "scope": "full",
         "id": "1d6c59b4-8e51-4ccf-abb4-2abd5f435617-2",
-        "image": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/stills7/frame-02-at-49.9s.png",
+        "image": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/stills7/frame-02-at-49.9s.png",
         "time": 49.9,
         "metadata": {
           "width": 1080,
@@ -1603,7 +1603,7 @@
     "latest": {
       "id": "35d334f6-92af-4fb7-9bd7-4cc59de9abf4",
       "completedAt": 1794071775945,
-      "output": "/home/nmaldaner/projetos/claude-diretor/filmes/por-dentro/motor-jato/renders/motor-jato-por-dentro-v2.mp4",
+      "output": "/home/nmaldaner/projetos/arckhe-claude-diretor/filmes/por-dentro/motor-jato/renders/motor-jato-por-dentro-v2.mp4",
       "status": "completed",
       "revision": "b56c2607-3993-4577-b68b-6192f47144c3"
     },

@@ -23,7 +23,7 @@ TIPOS = {
     "clipe": ("Clipe musical", "prompts/clipe-musical.md"),
     "lancamento": ("Lançamento de produto / projeto", "prompts/lancamento-produto.md"),
     "explicativo": ("Vídeo explicativo narrado", "prompts/explicativo.md"),
-    "estilo-cinema": ("Estilo de cinema (telejornal, plano-sequência, arte…)", "prompts/quadro-negro.md"),
+    "estilo-carckhe": ("Estilo de carckhe (telejornal, plano-sequência, arte…)", "prompts/quadro-negro.md"),
     "ciencia-3d": ("Ciência em 3D (por dentro de algo)", "prompts/ciencia-3d.md"),
     "matematica": ("Matemática animada", "prompts/quadro-negro.md"),
     "dados": ("Dados e gráficos animados", "prompts/explicativo.md"),
@@ -44,7 +44,7 @@ def _pontos(ferr, tipo, voz):
     p = 10.0 - 2.5 * pos
     if voz == "sim" and ferr["voz"] == "sim":
         p += 2.0
-    if ferr["grupo"] == "inema":
+    if ferr["grupo"] == "arckhe":
         p += 1.0
     p += float(ferr.get("bonus", 0))
     p += math.log10(ferr.get("estrelas", 0) + 1) / 5.0  # desempate pela comunidade
@@ -86,11 +86,11 @@ def _porque(f, tipo, gpu, voz):
         partes.append("roda sem GPU (mais lento)")
     if voz == "sim":
         partes.append("já traz narração" if f["voz"] == "sim" else "aceita a sua narração (voz local)")
-    outros = [n for n in f["inema"] if n != f["nome"]]
-    if f["grupo"] == "inema":
-        partes.append("projeto INEMA")
+    outros = [n for n in f["arckhe"] if n != f["nome"]]
+    if f["grupo"] == "arckhe":
+        partes.append("projeto ARCKHé AI")
     elif outros:
-        partes.append("no INEMA o mesmo é coberto por " + ", ".join(outros))
+        partes.append("no ARCKHé AI o mesmo é coberto por " + ", ".join(outros))
     return "; ".join(partes)
 
 
@@ -152,7 +152,7 @@ def formatar(tipo, gpu, voz, recs, estudo):
         linhas.append(f"Para estudar (sem copiar código): {e['url']} — {e['observacoes']}")
     linhas.append(f"Prompt pronto em PT: {caminho_prompt(tipo)}")
     if voz == "sim":
-        linhas.append("Voz: use voz local (Chatterbox via inemavox), nunca TTS por API.")
+        linhas.append("Voz: use voz local (Chatterbox via arckhevox), nunca TTS por API.")
     return "\n".join(linhas)
 
 

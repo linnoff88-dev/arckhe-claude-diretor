@@ -4,7 +4,7 @@
 
 **Objetivo:** explicativo narrado sobre um conceito técnico, cenas com uma ideia visual forte cada.
 
-**Ferramenta indicada:** [hyperframes](https://github.com/heygen-com/hyperframes) ou, no INEMA, [video-codigo](https://github.com/inematds/video-codigo) (voz local presa à palavra).
+**Ferramenta indicada:** [hyperframes](https://github.com/heygen-com/hyperframes) ou, no ARCKHé AI, [video-codigo](https://github.com/linnoff88-dev/video-codigo) (voz local presa à palavra).
 
 **Prompt para colar:**
 

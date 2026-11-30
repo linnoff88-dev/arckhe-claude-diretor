@@ -2,7 +2,7 @@
   "versao": "1.0.0",
   "estrelas_em": "2026-11-07",
   "legenda": {
-    "grupo": "selecao = 8 repos estudados a fundo; top10 = mais estrelados e ativos; em-alta = crescendo rápido em 2026; inema = projetos INEMA públicos",
+    "grupo": "selecao = 8 repos estudados a fundo; top10 = mais estrelados e ativos; em-alta = crescendo rápido em 2026; arckhe = projetos ARCKHé AI públicos",
     "gpu": "nao = roda em CPU; opcional = acelera com GPU mas roda sem; sim = precisa de GPU (WebGL/WebGPU pesado)",
     "voz": "sim = já traz narração; opcional = aceita narração de fora; nao = só música/sem fala",
     "tipos": "tipos de filme que a ferramenta resolve, em ordem de força (o 1º é onde ela é melhor)",
@@ -19,7 +19,7 @@
       "stack": "JavaScript, HTML/Canvas, ffmpeg, TTS local (Kokoro)",
       "grupo": "selecao",
       "tipos": [
-        "estilo-cinema",
+        "estilo-carckhe",
         "quadro-negro",
         "explicativo",
         "desenho",
@@ -32,8 +32,8 @@
       "deps": "npm install",
       "instalar": "git clone --depth 1 https://github.com/lemomo-ai/lemo-opuscar && cd lemo-opuscar && npm install",
       "so_estudo": false,
-      "observacoes": "Melhor qualidade da seleção. Tem verificador de tempo de leitura e voz checada por Whisper. Trocar o Kokoro pela voz local Chatterbox (inemavox).",
-      "inema": [
+      "observacoes": "Melhor qualidade da seleção. Tem verificador de tempo de leitura e voz checada por Whisper. Trocar o Kokoro pela voz local Chatterbox (arckhevox).",
+      "arckhe": [
         "video-codigo",
         "video-sem-rosto",
         "explicavideos"
@@ -59,7 +59,7 @@
       "instalar": "git clone --depth 1 https://github.com/JohnHeibel/ClaudeAnimationBase && cd ClaudeAnimationBase && npm install",
       "so_estudo": false,
       "observacoes": "Único da área com personagem animado. Chrome sem tela com GPU falha em algumas máquinas: renderize em CPU e divida em workers.",
-      "inema": [],
+      "arckhe": [],
       "bonus": 0
     },
     {
@@ -79,7 +79,7 @@
       "instalar": "abrir o link e estudar — sem licença, não clonar nem copiar código",
       "so_estudo": true,
       "observacoes": "Sem licença: só estudo. O instalar.sh recusa clonar e só mostra o link.",
-      "inema": [],
+      "arckhe": [],
       "bonus": 0
     },
     {
@@ -101,7 +101,7 @@
       "instalar": "git clone --depth 1 https://github.com/ledbetterljoshua/functional-emotions-video && cd functional-emotions-video && npm install",
       "so_estudo": false,
       "observacoes": "Técnica de pincel a óleo serve como acabamento no pixflow. Reconstruir o tempo da letra pede pip install -r analysis/requirements.txt.",
-      "inema": [
+      "arckhe": [
         "pixflow"
       ],
       "bonus": 0
@@ -129,8 +129,8 @@
       "deps": "npx hyperframes doctor",
       "instalar": "npx skills add heygen-com/hyperframes  (ou: npx hyperframes init meu-filme)",
       "so_estudo": false,
-      "observacoes": "Motor-base do INEMA. Registry com ~450 peças. Evitar as partes pagas.",
-      "inema": [
+      "observacoes": "Motor-base do ARCKHé AI. Registry com ~450 peças. Evitar as partes pagas.",
+      "arckhe": [
         "hyperframes",
         "explicavideos",
         "reel-ciencia-3d",
@@ -159,7 +159,7 @@
       "instalar": "npx skills add iart-ai/motion-skills  (ou copiar só as skills que precisar)",
       "so_estudo": false,
       "observacoes": "Copiar 3 skills (talking-head-b-roll, whiteboard, soundtrack); não precisa instalar tudo.",
-      "inema": [
+      "arckhe": [
         "video-codigo",
         "explicavideos"
       ],
@@ -182,7 +182,7 @@
       "instalar": "git clone --depth 1 https://github.com/joeseesun/opus-video-prompts",
       "so_estudo": false,
       "observacoes": "Fonte de ideias, não é ferramenta. Os prompts deste repositório (pasta prompts/) foram adaptados, não copiados.",
-      "inema": [],
+      "arckhe": [],
       "bonus": 0
     },
     {
@@ -202,7 +202,7 @@
       "instalar": "git clone --depth 1 https://github.com/yihui-dev/awesome-opus5-5-videos",
       "so_estudo": false,
       "observacoes": "Fonte de pautas e de prompts. Também no top 10.",
-      "inema": [],
+      "arckhe": [],
       "bonus": 0
     },
     {
@@ -224,7 +224,7 @@
       "instalar": "pip install manimgl",
       "so_estudo": false,
       "observacoes": "Versão do autor original; para agentes a versão comunidade ou a manimgx costuma ser mais simples.",
-      "inema": [],
+      "arckhe": [],
       "bonus": 0
     },
     {
@@ -247,7 +247,7 @@
       "instalar": "git clone --depth 1 https://github.com/calesthio/OpenMontage && cd OpenMontage && make setup",
       "so_estudo": false,
       "observacoes": "AGPL: modificar e servir exige abrir o código. Muitos recursos pedem chaves de API — usar só o caminho local.",
-      "inema": [
+      "arckhe": [
         "explicavideos"
       ],
       "bonus": -1
@@ -272,7 +272,7 @@
       "instalar": "npx create-video@latest",
       "so_estudo": false,
       "observacoes": "Licença própria: empresas acima de 3 pessoas pagam. Para conteúdo educativo aberto, ok.",
-      "inema": [
+      "arckhe": [
         "hyperframes"
       ],
       "bonus": 0
@@ -296,7 +296,7 @@
       "instalar": "pip install manim",
       "so_estudo": false,
       "observacoes": "A API que a manimgx imita; muitos exemplos na internet.",
-      "inema": [],
+      "arckhe": [],
       "bonus": 0
     },
     {
@@ -317,8 +317,8 @@
       "deps": "npx skills add https://github.com/latent-spaces/brag --skill brag-slim",
       "instalar": "no Claude Code: /plugin marketplace add latent-spaces/brag  e  /plugin install brag@brag",
       "so_estudo": false,
-      "observacoes": "Feito para o caso 'acabei um projeto, quero o vídeo'. Bom candidato a vídeo de lançamento de cada guia INEMA.",
-      "inema": [
+      "observacoes": "Feito para o caso 'acabei um projeto, quero o vídeo'. Bom candidato a vídeo de lançamento de cada guia ARCKHé AI.",
+      "arckhe": [
         "hyperframes",
         "explicavideos"
       ],
@@ -335,7 +335,7 @@
       "tipos": [
         "lancamento"
       ],
-      "resolve": "promo de produto cinematográfica e editável: 124 receitas de plano, 150 movimentos",
+      "resolve": "promo de produto carckhetográfica e editável: 124 receitas de plano, 150 movimentos",
       "peso": "médio (Remotion)",
       "gpu": "nao",
       "voz": "opcional",
@@ -343,7 +343,7 @@
       "instalar": "npx skills add Vincentwei1021/video-shotcraft",
       "so_estudo": false,
       "observacoes": "Sem chave de API. O README tem propaganda de um intermediário de API — ignorar.",
-      "inema": [
+      "arckhe": [
         "hyperframes"
       ],
       "bonus": 0
@@ -357,7 +357,7 @@
       "stack": "Python (uv) + Playwright + ffmpeg",
       "grupo": "top10",
       "tipos": [
-        "estilo-cinema",
+        "estilo-carckhe",
         "desenho",
         "explicativo"
       ],
@@ -369,7 +369,7 @@
       "instalar": "npx skills add alchaincyf/huashu-art-motion",
       "so_estudo": false,
       "observacoes": "Conteúdo da skill em chinês; o agente lê sem problema.",
-      "inema": [
+      "arckhe": [
         "pixflow"
       ],
       "bonus": 0
@@ -394,8 +394,8 @@
       "deps": "npx -y openfilm@latest doctor",
       "instalar": "npx skills add openfilm/openfilm",
       "so_estudo": false,
-      "observacoes": "Biblioteca de música/SFX grátis. Voz e imagem geradas pedem chaves de serviços — no INEMA, usar voz local.",
-      "inema": [
+      "observacoes": "Biblioteca de música/SFX grátis. Voz e imagem geradas pedem chaves de serviços — no ARCKHé AI, usar voz local.",
+      "arckhe": [
         "hyperframes",
         "video-codigo"
       ],
@@ -410,7 +410,7 @@
       "stack": "Skill + Bun + Playwright",
       "grupo": "em-alta",
       "tipos": [
-        "estilo-cinema"
+        "estilo-carckhe"
       ],
       "resolve": "refaz uma animação de referência quadro a quadro até bater pixel com o original",
       "peso": "médio (Bun + Chromium + ffmpeg estático)",
@@ -420,7 +420,7 @@
       "instalar": "npx skills add NiazMorshed2007/reanimate -g",
       "so_estudo": false,
       "observacoes": "Útil para aprender um estilo de animação que você viu num site e reproduzir com código próprio.",
-      "inema": [],
+      "arckhe": [],
       "bonus": 0
     },
     {
@@ -442,7 +442,7 @@
       "instalar": "npx skills add alchaincyf/huashu-motion",
       "so_estudo": false,
       "observacoes": "Conteúdo em chinês.",
-      "inema": [
+      "arckhe": [
         "hyperframes"
       ],
       "bonus": 0
@@ -456,7 +456,7 @@
       "stack": "Skill + Python (playwright, numpy, scipy, Pillow, matplotlib)",
       "grupo": "em-alta",
       "tipos": [
-        "estilo-cinema",
+        "estilo-carckhe",
         "explicativo"
       ],
       "resolve": "filme em plano-sequência: cada ideia nasce da anterior, sem corte para o próximo slide",
@@ -467,7 +467,7 @@
       "instalar": "git clone --depth 1 https://github.com/feitangyuan/onetake ~/.claude/skills/onetake",
       "so_estudo": false,
       "observacoes": "Licença não identificada pelo GitHub: conferir o arquivo LICENSE antes de reaproveitar código.",
-      "inema": [
+      "arckhe": [
         "pixflow"
       ],
       "bonus": 0
@@ -492,19 +492,19 @@
       "instalar": "uv tool install --python 3.14 manimgx   (ou: pip install manimgx com Python 3.13+)",
       "so_estudo": false,
       "observacoes": "Sem GPU usa o lavapipe (Vulkan em CPU) que vem no pacote Linux. Traz skill própria em skills/manimgx.",
-      "inema": [
+      "arckhe": [
         "reel-ciencia-3d"
       ],
       "bonus": 1.5
     },
     {
       "nome": "video-codigo",
-      "repo": "inematds/video-codigo",
-      "url": "https://github.com/inematds/video-codigo",
+      "repo": "linnoff88-dev/video-codigo",
+      "url": "https://github.com/linnoff88-dev/video-codigo",
       "estrelas": 0,
-      "licenca": "INEMA (conteúdo aberto)",
-      "stack": "HTML/Canvas → MP4, voz local presa à palavra (Chatterbox via inemavox)",
-      "grupo": "inema",
+      "licenca": "ARCKHé AI (conteúdo aberto)",
+      "stack": "HTML/Canvas → MP4, voz local presa à palavra (Chatterbox via arckhevox)",
+      "grupo": "arckhe",
       "tipos": [
         "b-roll",
         "explicativo",
@@ -515,22 +515,22 @@
       "gpu": "nao",
       "voz": "sim",
       "deps": "./instalar.sh",
-      "instalar": "git clone --depth 1 https://github.com/inematds/video-codigo && cd video-codigo && ./instalar.sh",
+      "instalar": "git clone --depth 1 https://github.com/linnoff88-dev/video-codigo && cd video-codigo && ./instalar.sh",
       "so_estudo": false,
-      "observacoes": "Projeto INEMA. A voz é local (nada de API).",
-      "inema": [
+      "observacoes": "Projeto ARCKHé AI. A voz é local (nada de API).",
+      "arckhe": [
         "video-codigo"
       ],
       "bonus": 0
     },
     {
       "nome": "reel-ciencia-3d",
-      "repo": "inematds/reel-ciencia-3d",
-      "url": "https://github.com/inematds/reel-ciencia-3d",
+      "repo": "linnoff88-dev/reel-ciencia-3d",
+      "url": "https://github.com/linnoff88-dev/reel-ciencia-3d",
       "estrelas": 0,
       "licenca": "MIT",
       "stack": "HyperFrames + Three.js",
-      "grupo": "inema",
+      "grupo": "arckhe",
       "tipos": [
         "ciencia-3d"
       ],
@@ -539,10 +539,10 @@
       "gpu": "nao",
       "voz": "opcional",
       "deps": "npm install",
-      "instalar": "git clone --depth 1 https://github.com/inematds/reel-ciencia-3d && cd reel-ciencia-3d && npm install",
+      "instalar": "git clone --depth 1 https://github.com/linnoff88-dev/reel-ciencia-3d && cd reel-ciencia-3d && npm install",
       "so_estudo": false,
-      "observacoes": "Projeto INEMA. Render em CPU.",
-      "inema": [
+      "observacoes": "Projeto ARCKHé AI. Render em CPU.",
+      "arckhe": [
         "reel-ciencia-3d"
       ],
       "bonus": 0

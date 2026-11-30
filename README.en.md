@@ -14,7 +14,7 @@ The program and its prompts are in Portuguese.
 
 | File | What it’s for |
 |---|---|
-| [`repos.json`](repos.json) | 22 tools in this field: stars, license, stack, film type, weight, GPU, voice, install command, and which INEMA project covers the same use case |
+| [`repos.json`](repos.json) | 22 tools in this field: stars, license, stack, film type, weight, GPU, voice, install command, and which ARCKHé AI project covers the same use case |
 | [`escolher.py`](escolher.py) | asks questions (or accepts flags) and recommends 1 to 3 tools, with reasons |
 | [`instalar.sh`](instalar.sh) | clones the selected tool; heavy dependencies are installed only with `--com-deps` |
 | [`prompts/`](prompts/) | 3 testable prompts per film type, in PT, each with an objective, tool, prompt, and how to check it |
@@ -25,23 +25,23 @@ The program and its prompts are in Portuguese.
 ## Get started in 1 minute
 
 ```bash
-git clone https://github.com/inematds/claude-diretor
+git clone https://github.com/linnoff88-dev/arckhe-claude-diretor
 cd claude-diretor
 python3 escolher.py                                   # answers 3 questions
 python3 escolher.py --tipo explicativo --gpu nao --voz sim
 ./instalar.sh hyperframes                             # clones into ~/diretor-repos/hyperframes
 ```
 
-Types: `desenho`, `clipe`, `lancamento`, `explicativo`, `estilo-cinema`, `ciencia-3d`, `matematica`, `dados`, `b-roll`, `quadro-negro` (`python3 escolher.py --listar`).
+Types: `desenho`, `clipe`, `lancamento`, `explicativo`, `estilo-carckhe`, `ciencia-3d`, `matematica`, `dados`, `b-roll`, `quadro-negro` (`python3 escolher.py --listar`).
 
 Example output:
 
 ```text
 Filme: Ciência em 3D (por dentro de algo)  (gpu=nao, voz=nao)
 
-1. reel-ciencia-3d  —  https://github.com/inematds/reel-ciencia-3d  (0★, MIT)
-   Por quê: reels de ciência 'E se…?' 9:16 em 3D feitos só com código; é a especialidade dela; roda em CPU; projeto INEMA
-   Instalar: git clone --depth 1 https://github.com/inematds/reel-ciencia-3d && cd reel-ciencia-3d && npm install
+1. reel-ciencia-3d  —  https://github.com/linnoff88-dev/reel-ciencia-3d  (0★, MIT)
+   Por quê: reels de ciência 'E se…?' 9:16 em 3D feitos só com código; é a especialidade dela; roda em CPU; projeto ARCKHé AI
+   Instalar: git clone --depth 1 https://github.com/linnoff88-dev/reel-ciencia-3d && cd reel-ciencia-3d && npm install
 2. manimgx  —  https://github.com/academa-labs/manimgx
 ...
 Prompt pronto em PT: prompts/ciencia-3d.md
@@ -83,4 +83,4 @@ They cover each film type, the GPU and voice filters, interactive mode, JSON out
 
 MIT — see [LICENSE](LICENSE). Each listed tool has its own license (the `licenca` field in `repos.json`).
 
-Made by [INEMA](https://inema.club) — open and free content about practical AI.
+Made by [ARCKHé AI](https://linnoff88-dev.github.io/arckhe-claude-diretor) — open and free content about practical AI.

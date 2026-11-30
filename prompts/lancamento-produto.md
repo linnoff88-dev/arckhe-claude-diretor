@@ -14,7 +14,7 @@
 Leia este projeto (README, código, guia) e faça o vídeo de lançamento:
 - Gancho nos 2 primeiros segundos com o ganho para quem usa (não o nome da tecnologia).
 - 2 ou 3 destaques, cada um mostrando algo real do projeto (comando, tela, resultado).
-- Fecho com o nome e "tudo no inema.club".
+- Fecho com o nome e "tudo no linnoff88-dev.github.io/arckhe-claude-diretor".
 - Cores: preto #0c0c10, amarelo #FACC15 só em destaque; títulos em Sora.
 - Sem voz; trilha e efeitos discretos, sem whoosh.
 - Nunca coloque chaves, e-mails ou caminhos internos na tela.
@@ -23,9 +23,9 @@ Entregue também o texto curto para postar.
 
 **Como conferir:** o gancho é entendível sem som? Algum segredo/caminho local aparece em algum quadro (folha a cada 1 s)? Duração 20 s ± 0,5.
 
-## 2. Promo cinematográfica de produto
+## 2. Promo carckhetográfica de produto
 
-**Objetivo:** 30 s de promo com planos de cinema (close, travelling, revelação) para um app ou produto.
+**Objetivo:** 30 s de promo com planos de carckhe (close, travelling, revelação) para um app ou produto.
 
 **Ferramenta indicada:** [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) (Remotion) ou [huashu-motion](https://github.com/alchaincyf/huashu-motion).
 
