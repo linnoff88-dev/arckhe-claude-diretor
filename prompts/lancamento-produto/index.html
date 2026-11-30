@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lançamento de produto — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Lançamento de produto</h1><p>Promoção que converte — lançamento de produto</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/docs/">Docs</a></div>
+<div class="wrap">
+<h2>1. Acabei o projeto, quero o vídeo</h2>
+<p><strong>Objetivo:</strong> vídeo de 20 s que apresenta um projeto de código (ou um guia) com trilha e texto para divulgar.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/latent-spaces/brag">brag</a> (<code>/brag-slim</code>). Alternativa: <a href="https://github.com/heygen-com/hyperframes">hyperframes</a>.</p>
+<p><strong>Prompt para colar (dentro da pasta do projeto):</strong></p>
+<pre>
+/brag-slim --format vertical --duration 20
+
+Leia este projeto (README, código, guia) e faça o vídeo de lançamento:
+- Gancho nos 2 primeiros segundos com o ganho para quem usa (não o nome da tecnologia).
+- 2 ou 3 destaques, cada um mostrando algo real do projeto (comando, tela, resultado).
+- Fecho com o nome e &quot;tudo no linnoff88-dev.github.io/arckhe-claude-diretor&quot;.
+- Cores: preto #0c0c10, amarelo #FACC15 só em destaque; títulos em Sora.
+- Sem voz; trilha e efeitos discretos, sem whoosh.
+- Nunca coloque chaves, e-mails ou caminhos internos na tela.
+Entregue também o texto curto para postar.
+</pre>
+<p><strong>Como conferir:</strong> o gancho é entendível sem som? Algum segredo/caminho local aparece em algum quadro (folha a cada 1 s)? Duração 20 s ± 0,5.</p>
+<h2>2. Promo carckhetográfica de produto</h2>
+<p><strong>Objetivo:</strong> 30 s de promo com planos de carckhe (close, travelling, revelação) para um app ou produto.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/Vincentwei1021/video-shotcraft">video-shotcraft</a> (Remotion) ou <a href="https://github.com/alchaincyf/huashu-motion">huashu-motion</a>.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Faça uma promo de 30 s, 1920x1080, do app descrito em ./briefing.md, com capturas em ./telas/.
+Monte a lista de planos antes (6 a 8 planos: tipo de plano, movimento de câmera, duração, o que mostra)
+e me mostre. Depois renderize. Regras: a tela do app nunca distorce; texto no máximo 6 palavras por plano;
+a trilha tem uma virada no plano da revelação; último plano parado 2 s com nome e chamada.
+Tudo em código, sem vídeo por IA.
+</pre>
+<p><strong>Como conferir:</strong> a lista de planos foi respeitada (compare quadro a quadro)? As capturas estão nítidas (sem upscale borrado)?</p>
+<h2>3. História de um lugar em 45 s</h2>
+<p><strong>Objetivo:</strong> motion graphic leve que conta a história de algo (um prédio, uma empresa, uma ferramenta) do começo até hoje, terminando num convite.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/heygen-com/hyperframes">hyperframes</a> (GSAP).</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Faça um motion graphic de 30–45 s, estilo explicativo, contando a história do &lt;ASSUNTO&gt; do começo
+até hoje: começa com um desenho mínimo (planta, rascunho) e vai se completando até o estado atual.
+Marque 4 a 6 datas reais (confira as datas numa fonte e liste as fontes no final da resposta).
+Use as imagens da pasta ./imagens. Feche com o convite: &quot;&lt;CHAMADA&gt;&quot;.
+Anime com GSAP, render em CPU. Se tiver confiança, não pergunte: decida e me conte.
+</pre>
+<p><strong>Como conferir:</strong> as datas batem com as fontes listadas? O desenho evolui sem pular etapas?</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">arckhe-claude-diretor</a></div>
+</body>
+</html>

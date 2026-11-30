@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipe musical — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Clipe musical</h1><p>Ritmo, cortes e beat — clipe musical por código</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/docs/">Docs</a></div>
+<div class="wrap">
+<h2>1. Clipe pintado com a letra no tempo</h2>
+<p><strong>Objetivo:</strong> clipe de uma música (sua ou livre de direitos) com pinceladas que reagem ao som e a letra aparecendo na hora certa.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/ledbetterljoshua/functional-emotions-video">functional-emotions-video</a> (precisa de GPU). Sem GPU: <a href="https://github.com/heygen-com/hyperframes">hyperframes</a> com Canvas 2D.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Tenho a música em ./musica.mp3 (direitos liberados). Faça um clipe pintado:
+
+1. Separe a voz do instrumental, transcreva a letra e alinhe palavra por palavra com o tempo.
+   Salve em letra.json e me mostre as 10 primeiras palavras com tempo.
+2. Extraia batida, energia e graves por quadro (features.json).
+3. Visual: pinceladas a óleo que se movem com os graves; a cor muda no refrão; a letra aparece
+   escrita à mão, palavra por palavra, exatamente quando é cantada.
+4. Tudo em código (WebGL ou Canvas). Nada de vídeo gerado por IA.
+5. 1920x1080, 30 fps, a duração da música.
+
+Teste com os primeiros 5 s antes do render inteiro.
+</pre>
+<p><strong>Como conferir:</strong> pegue 3 palavras ao acaso no <code>letra.json</code> e veja se o quadro daquele instante mostra a palavra. Pinceladas mudam no refrão? Áudio e imagem com a mesma duração (<code>ffprobe</code>).</p>
+<h2>2. Tipografia que constrói o chão</h2>
+<p><strong>Objetivo:</strong> 20 s de poema falado encenado só com tipografia, em que as palavras viram estrutura (viga, cabo, piso).</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/heygen-com/hyperframes">hyperframes</a> (SVG + GSAP).</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Faça um filme de 20 segundos, 1080x1080, só com tipografia, chamado &quot;CONSTRUIR O CHÃO&quot;.
+Texto exato, nesta ordem:
+&quot;Mandaram a gente esperar.&quot; / &quot;A gente aprendeu o peso da espera.&quot; / &quot;Aí uma voz abriu espaço.&quot; /
+&quot;Depois outra.&quot; / &quot;Agora o chão é nosso.&quot;
+
+Regra central: cada palavra-chave tem papel de arquitetura. ESPERAR é uma viga em cima.
+ESPERA é uma carga pendurada. VOZ é um pilar. ESPAÇO é uma abertura. CHÃO é a plataforma
+onde a última frase fica de pé. Os papéis saem das próprias letras, não de desenhos atrás do texto.
+
+Cores: fundo #0c0c10, texto #F4F1EA, destaque #FACC15. Serifa forte para a fala,
+grotesca pesada para as palavras que sustentam. Nada de megafone, bandeira ou multidão.
+Trilha percussiva que bate nos encaixes. Tudo legível sem som.
+
+Mostre a decupagem (tempo de cada frase) antes; depois 4 s de teste.
+</pre>
+<p><strong>Como conferir:</strong> a frase final está apoiada no CHÃO feito pelas palavras anteriores? Cada frase fica na tela tempo suficiente para ler (≥ 1,5 s por linha)?</p>
+<h2>3. Visualizador de batida</h2>
+<p><strong>Objetivo:</strong> clipe simples e bonito para música instrumental, com formas que respondem ao som.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/heygen-com/hyperframes">hyperframes</a>.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Faça um clipe 1080x1920 para ./trilha.mp3: círculos concêntricos que pulsam com o grave,
+linhas finas que reagem aos agudos e uma mudança de paleta em cada seção da música
+(detecte as seções pela energia). Fundo escuro, um único acento amarelo #FACC15.
+Analise o áudio primeiro e salve os tempos das seções. Nada de vídeo por IA. Teste 5 s.
+</pre>
+<p><strong>Como conferir:</strong> a paleta muda exatamente nos tempos das seções detectadas? Nenhum quadro estourado (branco puro em tela cheia)?</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">arckhe-claude-diretor</a></div>
+</body>
+</html>

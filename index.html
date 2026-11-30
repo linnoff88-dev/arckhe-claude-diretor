@@ -1,8 +1,31 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>🎬 claude-diretor — diga o filme, ele escolhe a ferramenta — ARCKHÉ AI</title><link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/capa/favicon.ico" type="image/x-icon">
-<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:4rem 1.5rem;text-align:center}
+<title>claude-diretor — ARCKHÉ AI</title><link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/capa/favicon.ico" type="image/x-icon">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center}
 .hero h1{font-size:2.4rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:1rem auto;max-width:600px}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697B93}</style></head>
-<body><div class="hero"><h1>🎬 claude-diretor — diga o filme, ele escolhe a ferramenta</h1><p>Você diz que filme quer — desenho animado, clipe musical, lançamento de produto, explicativo, ciência em 3D, matemática, quadro-negro, b-roll — e o **claude-diretor** diz **qual ferramenta usar**, **como instalar** e entrega um **prompt pronto em português** para colar no Claude Code ou no Codex.</p></div><div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">arckhe-claude-diretor</a></div></body></html>
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:2rem 1.5rem;max-width:900px;margin:0 auto}
+.card{background:#14141f;border:1px solid #26263a;border-radius:12px;padding:1.5rem;text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:#6C67BD}.card h2{color:#6C67BD;font-size:1.05rem;margin-bottom:.5rem}.card p{color:#9a97a8;font-size:.9rem}
+.code{max-width:900px;margin:0 auto;padding:0 1.5rem 2rem}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;color:#d8b4fe;font-size:.85rem}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697B93}</style></head>
+<body>
+<div class="hero"><h1>claude-diretor</h1><p>Você diz que filme quer — desenho animado, clipe musical, lançamento de produto, explicativo, ciência em 3D, matemática, quadro-negro, b-roll — e o claude-diretor diz qual ferramenta usar, como instalar e entrega um prompt pronto em português.</p></div>
+<div class="grid">
+<a class="card" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/desenho-animado/"><h2>Desenho animado</h2><p>Animação com personagem e voz.</p></a>
+<a class="card" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/clipe-musical/"><h2>Clipe musical</h2><p>Ritmo, cortes e beat.</p></a>
+<a class="card" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/lancamento-produto/"><h2>Lançamento de produto</h2><p>Promoção que converte.</p></a>
+<a class="card" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/explicativo/"><h2>Explicativo</h2><p>Ensine com clareza.</p></a>
+<a class="card" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/ciencia-3d/"><h2>Ciência em 3D</h2><p>Vá por dentro de algo.</p></a>
+<a class="card" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/quadro-negro/"><h2>Quadro-negro</h2><p>Aula desenhada.</p></a>
+<a class="card" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/b-roll/"><h2>B-roll</h2><p>Cortes rápidos e ritmo.</p></a>
+<a class="card" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/docs/top10/"><h2>Top 10</h2><p>Ferramentas em alta.</p></a>
+</div>
+<div class="code"><pre>git clone https://github.com/linnoff88-dev/arckhe-claude-diretor
+cd claude-diretor
+python3 escolher.py
+python3 escolher.py --tipo explicativo --gpu nao --voz sim
+./instalar.sh hyperframes</pre></div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">arckhe-claude-diretor</a></div>
+</body></html>

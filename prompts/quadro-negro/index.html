@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quadro-negro — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Quadro-negro</h1><p>Aula no quadro — explicação desenhada</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/docs/">Docs</a></div>
+<div class="wrap">
+<h2>1. Aula no quadro-negro</h2>
+<p><strong>Objetivo:</strong> explicativo com giz no quadro-negro: o traço se desenha enquanto a voz fala.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/lemomo-ai/lemo-opuscar">lemo-opuscar</a> (estilo quadro-negro). Alternativa: skill de whiteboard do <a href="https://github.com/iart-ai/motion-skills">motion-skills</a>.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Use o estilo quadro-negro e faça uma aula de 90 s: &quot;Por que o céu é azul&quot;.
+- Quadro verde-escuro com textura leve; giz branco e um giz amarelo para o que importa.
+- Cada desenho se traça no momento em que a narração fala dele (traço progressivo, não aparece pronto).
+- Narração em PT com voz local; confira cada fala com transcrição antes do render.
+- O quadro vai enchendo; no fim, a câmera recua e mostra o quadro inteiro como resumo.
+- 1920x1080, 30 fps. Teste os primeiros 5 s.
+</pre>
+<p><strong>Como conferir:</strong> o traço começa no instante da palavra (± 0,3 s)? O quadro final resume a aula inteira? Texto em giz legível.</p>
+<h2>2. Matemática que se move (Manim)</h2>
+<p><strong>Objetivo:</strong> demonstração visual de uma fórmula, no estilo 3Blue1Brown.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/academa-labs/manimgx">manimgx</a> (rápido, API do Manim) ou <a href="https://github.com/ManimCommunity/manim">ManimCommunity/manim</a>.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Com ManimGX, faça uma cena de 45 s que demonstra a fórmula de Bhaskara completando o quadrado
+com retângulos coloridos que se movem até formar o quadrado, e os termos da equação que acompanham
+cada movimento. Fundo #0c0c10, um destaque #FACC15. Use VGroup/next_to para os rótulos seguirem as
+formas. Antes de exportar, inspecione o layout num quadro parado e me mostre. Entregue o .py e o MP4.
+</pre>
+<p><strong>Como conferir:</strong> cada passo algébrico na tela corresponde ao movimento geométrico? Nenhum rótulo sobreposto (quadro parado de cada passo).</p>
+<h2>3. Telejornal em código</h2>
+<p><strong>Objetivo:</strong> 60 s no estilo de telejornal (vinheta, tarja, mapa, gráfico) sem câmera nem apresentador.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/lemomo-ai/lemo-opuscar">lemo-opuscar</a> (estilo telejornal) ou <a href="https://github.com/feitangyuan/onetake">onetake</a> para plano-sequência.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Faça 60 s no estilo telejornal sobre &lt;NOTÍCIA REAL, com fonte&gt;:
+vinheta de 2 s, tarja com a manchete, mapa do local se aproximando, um gráfico com o número principal,
+e fecho com a fonte na tela. Preto + amarelo #FACC15, títulos em Sora. Narração com voz local.
+Nada de imagem que pareça foto falsa do acontecimento: use mapa, dado e tipografia.
+</pre>
+<p><strong>Como conferir:</strong> fonte visível? Números iguais aos da fonte? A tarja nunca cobre o dado principal.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">arckhe-claude-diretor</a></div>
+</body>
+</html>

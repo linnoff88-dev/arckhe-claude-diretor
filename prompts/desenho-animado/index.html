@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desenho animado — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Desenho animado</h1><p>Animação com personagem e voz</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/docs/">Docs</a></div>
+<div class="wrap">
+<h2>1. A aventura do fóton</h2>
+<p><strong>Objetivo:</strong> curta de 60 s, estilo livro infantil, com um personagem (um fóton) que tem personalidade e ensina física de verdade.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/JohnHeibel/ClaudeAnimationBase">ClaudeAnimationBase</a> (traço pintado com p5.brush). Alternativa: <a href="https://github.com/heygen-com/hyperframes">hyperframes</a> com Canvas.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Faça um desenho animado de 60 segundos, do começo ao fim, sozinho. Não pare para me perguntar:
+decida e me conte as decisões no final.
+
+Tema: a viagem de um fóton, do centro do Sol até o olho de uma criança na Terra.
+Estilo: livro infantil pintado à mão, traço de pincel, cores quentes no Sol e frias no espaço.
+O fóton é um personagem: olhos grandes, cara de curioso, reage a cada choque.
+
+Regras:
+- Tudo desenhado por código, quadro a quadro (p5.js + p5.brush). Nada de gerador de vídeo por IA.
+- Ciência certa: o &quot;passeio aleatório&quot; dentro do Sol tem que ser um passeio aleatório de verdade,
+  simulado, não um desenho dele. Mostre números reais (temperatura do núcleo, tempo de saída do Sol,
+  8 min e 20 s até a Terra) e diga quando a estimativa é incerta.
+- Uma piada visual por cena (onomatopeia, careta, um personagem secundário que volta no fim).
+- Narração em português com voz local (TTS que roda nesta máquina). Legenda queimada, grande,
+  porque a maioria assiste sem som.
+- 1920x1080, 30 fps, exatamente 60 s. Música que muda a cada cena e fica baixa sob a voz.
+
+Antes do render inteiro: renderize 4 s da cena mais difícil e me mostre 6 quadros numa folha.
+</pre>
+<p><strong>Como conferir:</strong> folha de quadros com 1 quadro a cada 5 s — o personagem é o mesmo em todos (cor, olhos, tamanho)? Os números aparecem na tela e batem com fonte? A legenda é legível no celular? Duração exata com <code>ffprobe</code>.</p>
+<h2>2. A história do Brasil em traço</h2>
+<p><strong>Objetivo:</strong> 90 s de linha do tempo animada em traço preto sobre papel, leve e divertida.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/lemomo-ai/lemo-opuscar">lemo-opuscar</a> (estilos de traço) ou <a href="https://github.com/alchaincyf/huashu-art-motion">huashu-art-motion</a>.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Faça uma animação de 90 segundos que conta a história do Brasil, de 1500 até hoje, em traço:
+desenho de linha preta sobre papel creme, como caderno de esboço. Tom leve, com humor, sem caricatura
+ofensiva. Cada época ganha um objeto-símbolo que se desenha na tela (caravela, engenho, café, trem,
+Brasília, celular) e se transforma no próximo — sem corte seco.
+
+- Ano grande no canto, contando.
+- No máximo 8 palavras por tela; o resto é desenho.
+- Música instrumental que acelera perto do presente.
+- Tudo em código; nada de imagem gerada por IA.
+- 1080x1920 (vertical), 30 fps.
+
+Primeiro me mostre o roteiro em 8 linhas (época → objeto → transição). Depois renderize 5 s e confira
+os quadros antes de seguir.
+</pre>
+<p><strong>Como conferir:</strong> cada transição nasce do objeto anterior? O ano nunca pula para trás? Folha de quadros a cada 3 s sem tela vazia.</p>
+<h2>3. Mascote que explica</h2>
+<p><strong>Objetivo:</strong> mascote animado (robô ou bicho) apresentando uma ideia em 30 s.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/JohnHeibel/ClaudeAnimationBase">ClaudeAnimationBase</a>.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Crie um mascote animado — um robô pequeno, realista no estilo de robô humanoide moderno, nada de
+cartoon infantil — que explica em 30 segundos &quot;o que é um agente de IA&quot;.
+
+1. Primeiro desenhe a folha do personagem: frente, perfil, 3 expressões (curioso, explicando, feliz).
+   Pare e me mostre.
+2. Depois anime: ele entra, aponta para 3 ícones que se desenham (ler, decidir, agir), e fecha com
+   um gesto. Lábios simples sincronizados com a narração.
+3. Narração em PT com voz local; legenda grande embaixo.
+4. 1080x1080, 30 fps. Render em CPU, dividido em partes se ficar lento.
+</pre>
+<p><strong>Como conferir:</strong> o personagem fica igual à folha em todos os quadros? A boca abre quando há fala e fecha nas pausas? Sem quadro preto entre partes.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">arckhe-claude-diretor</a></div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B-roll — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>B-roll</h1><p>Filmagem deapoio — cortes rápidos e ritmo</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/docs/">Docs</a></div>
+<div class="wrap">
+<h2>1. Talking head vira aula em traço</h2>
+<p><strong>Objetivo:</strong> pegar um vídeo seu falando para a câmera e trocar o fundo por animação que segue o que você diz.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/linnoff88-dev/video-codigo">video-codigo</a> + skill talking-head-b-roll do <a href="https://github.com/iart-ai/motion-skills">motion-skills</a>.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Transforme ./aula.mp4 (eu falando para a câmera) em uma nova versão vertical aula-broll.mp4:
+1. Eu fico pequeno, num círculo no canto inferior direito, visível mas sem cobrir a legenda.
+2. A tela principal vira animação em traço que acompanha a fala: quando eu falo de um conceito,
+   o desenho daquele conceito aparece. Leve e divertido, sem realismo.
+3. Áudio original, legenda original e duração iguais ao original.
+Transcreva primeiro, marque os conceitos com tempo (conceitos.json) e me mostre a lista antes de animar.
+</pre>
+<p><strong>Como conferir:</strong> sorteie 3 conceitos do <code>conceitos.json</code> e veja se o desenho certo está na tela no tempo marcado. Duração idêntica (<code>ffprobe</code> nos dois arquivos).</p>
+<h2>2. Cortes de cobertura para live</h2>
+<p><strong>Objetivo:</strong> de uma live longa, gerar b-roll animado só nos trechos em que a tela fica parada.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/heygen-com/hyperframes">hyperframes</a>.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Na gravação ./live.mp4, ache os trechos de mais de 8 s em que a imagem quase não muda
+(diferença entre quadros baixa). Para cada um, crie um card animado de 4–6 s com a ideia principal
+daquele trecho (da transcrição), no estilo preto + amarelo #FACC15, e monte uma versão com esses cards
+por cima. Liste os trechos encontrados antes de renderizar.
+</pre>
+<p><strong>Como conferir:</strong> os cards entram só nos trechos listados? A voz nunca é cortada?</p>
+<h2>3. Infográfico na palavra certa</h2>
+<p><strong>Objetivo:</strong> sobrepor números e ícones a um vídeo falado exatamente quando a palavra é dita.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/linnoff88-dev/video-codigo">video-codigo</a> (tempo por palavra).</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+No vídeo ./fala.mp4, transcreva com tempo por palavra. Toda vez que eu falar um número, uma
+porcentagem ou o nome de uma ferramenta, mostre na tela por 2 s: o número enorme, ou o nome com
+um ícone simples desenhado em código. Entrada exatamente na palavra (± 0,1 s), saída suave.
+Gere a lista de ocorrências primeiro.
+</pre>
+<p><strong>Como conferir:</strong> para 3 ocorrências, o quadro no tempo da palavra já mostra o elemento? Nada cobre o rosto.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">arckhe-claude-diretor</a></div>
+</body>
+</html>

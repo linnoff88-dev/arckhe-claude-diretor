@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciência em 3D — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Ciência em 3D</h1><p>Vá por dentro de algo — ciência em três dimensões</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/docs/">Docs</a></div>
+<div class="wrap">
+<h2>1. Coração por dentro</h2>
+<p><strong>Objetivo:</strong> coração humano em 3D, batendo, com válvulas e fluxo de sangue, virando vídeo de 40 s.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/linnoff88-dev/reel-ciencia-3d">reel-ciencia-3d</a> (HyperFrames + Three.js) ou <a href="https://github.com/heygen-com/hyperframes">hyperframes</a>.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Construa um coração humano em 3D com Three.js, num HTML só, e transforme em vídeo 1080x1920 de 40 s.
+- Músculo vermelho escuro com artérias por cima; dentro: 4 câmaras, 4 válvulas, aorta,
+  artéria pulmonar, veias que voltam, e o sistema elétrico que dá o ritmo.
+- Bate ~1 vez por segundo; válvulas abrem e fecham no tempo certo; sangue azul entra, vermelho sai
+  (partículas seguindo o caminho real).
+- Câmera: começa de fora, gira, corta o coração ao meio e entra numa câmara.
+- Rótulos curtos que aparecem quando a parte está em foco.
+- Iluminação neutra, sem tom amarelado. Render em CPU.
+Teste 4 s primeiro e me mostre 6 quadros.
+</pre>
+<p><strong>Como conferir:</strong> o sangue nunca atravessa uma válvula fechada? A ordem do fluxo (veias → átrio → ventrículo → artéria) está certa? Rótulos legíveis no celular.</p>
+<h2>2. Turbina desmontada</h2>
+<p><strong>Objetivo:</strong> motor a jato em 3D que explode em peças, cada etapa rotulada.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/heygen-com/hyperframes">hyperframes</a> + Three.js.</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Faça um motor turbofan em 3D (Three.js) e um vídeo de 45 s que o desmonta:
+&quot;aspira, comprime, queima, sopra&quot; — cada etapa com rótulo:
+&gt; o fan puxa muito ar; a maior parte desvia do núcleo e faz a maior parte do empuxo
+&gt; os compressores apertam o ar ~40 vezes e ele esquenta
+&gt; o combustível queima mais quente que o ponto de fusão do metal da turbina
+&gt; as pás sobrevivem com ar de resfriamento e revestimento térmico
+&gt; dois eixos, um dentro do outro, girando em velocidades diferentes
+No fim, explode em todas as etapas, lado a lado. Confira os números numa fonte e cite-as.
+</pre>
+<p><strong>Como conferir:</strong> os dois eixos giram em velocidades diferentes? Cada rótulo aparece junto da peça certa?</p>
+<h2>3. Do quarto ao quark</h2>
+<p><strong>Objetivo:</strong> zoom contínuo em 6 escalas, sem corte.</p>
+<p><strong>Ferramenta indicada:</strong> <a href="https://github.com/heygen-com/hyperframes">hyperframes</a> ou <a href="https://github.com/academa-labs/manimgx">manimgx</a> (3D rápido).</p>
+<p><strong>Prompt para colar:</strong></p>
+<pre>
+Faça um zoom contínuo de 40 s, sem corte: um quarto → um notebook na mesa → o chip do notebook →
+um transistor → um átomo de silício → um próton com seus quarks. Cada escala ganha a medida na tela
+(1 m, 30 cm, 1 cm, 50 nm, 0,2 nm, 1 fm). A transição acontece &quot;por dentro&quot; do objeto: a câmera entra
+num detalhe que vira a próxima cena. Sem marcas registradas na tela.
+</pre>
+<p><strong>Como conferir:</strong> a medida diminui sempre (nunca volta)? Não há quadro com corte seco (compare quadros vizinhos nas transições)?</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">arckhe-claude-diretor</a></div>
+</body>
+</html>

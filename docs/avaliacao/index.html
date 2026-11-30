@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avaliação — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-diretor/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Avaliação</h1><p>O que vale adotar — avaliação de ferramentas</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/docs/">Docs</a></div>
+<div class="wrap">
+<p>Os três foram clonados em <code>~/projetos/diretor-repos/</code> e lidos (README, skills, estrutura). Nada foi instalado nem renderizado ainda — a avaliação é de leitura. Comparação com o que o ARCKHé AI já usa: <strong>hyperframes</strong> (HTML → vídeo, motor-base) e <strong>video-codigo</strong> (HTML/Canvas → MP4 com voz local presa à palavra).</p>
+<h2>openfilm/openfilm — 5,2k★, MIT</h2>
+<p><strong>O que é.</strong> Um "agente de vídeo" aberto: o agente (Claude Code, Codex) escreve o filme como <code>film.html</code>, com faixas de páginas animadas, imagens e som; cada plano é uma página web com uma função <code>frame(t)</code> que desenha qualquer instante (Canvas, SVG, Three.js, WebGL, GSAP). Vem com o <strong>Studio</strong>, um editor local no navegador: mover, trocar texto e cor, cortar na linha do tempo — à mão ou pedindo. CLI: <code>openfilm open | look | render | get | canvas | doctor</code>. Node 22.2+, ffmpeg, Chromium baixado na primeira vez (~100 MB). Biblioteca grátis de música, sons, transições e modelos.</p>
+<p><strong>Comparado ao hyperframes / video-codigo.</strong> Mesma ideia (filme = página web renderizada), com duas diferenças reais: (1) <code>frame(t)</code> puro em vez de framework — o agente não precisa aprender API nova; (2) o editor humano. O hyperframes tem o registry maior (~450 peças) e já está nas nossas skills; o video-codigo tem a voz local presa à palavra, que o openfilm não tem (a voz dele vem de serviços com chave).</p>
+<p><strong>Vale adotar?</strong> <strong>Sim, como editor de acabamento</strong>, não como motor novo. Uso: quando o Nei quiser mexer à mão num filme pronto (trocar um texto, mover um elemento, aparar um corte) sem pedir de novo ao agente. <code>openfilm look</code> (folha de quadros) também serve de verificação. <strong>Não ligar</strong> os serviços de voz/imagem com chave; voz continua local.</p>
+<h2>latent-spaces/brag — 20,6k★, MIT</h2>
+<p><strong>O que é.</strong> Uma skill (<code>/brag</code> e <code>/brag-slim</code>) que lê um projeto ou um site e entrega um vídeo de lançamento de ~20 s com trilha, movimento e o texto para divulgar. <code>/brag</code> clássico usa HyperFrames e traz música e SFX no pacote; <code>/brag-slim</code> é um arquivo só, sem assets, em que o modelo faz tudo com o que há na máquina. Instala como plugin do Claude Code ou do Codex, ou <code>npx skills add</code>. Avisa para nunca levar segredo, e-mail ou caminho interno para a tela.</p>
+<p><strong>Comparado ao hyperframes / video-codigo.</strong> É uma camada de <strong>direção</strong> em cima do hyperframes, focada num caso só: "acabei, quero mostrar". Nossas skills de vídeo fazem explicativo e reel; nenhuma lê o repositório e decide sozinha o gancho e os destaques.</p>
+<p><strong>Vale adotar?</strong> <strong>Sim — vídeo de lançamento de cada guia ARCKHé AI.</strong> Todo projeto novo tem repo + guia; rodar <code>/brag-slim --format vertical</code> na pasta do projeto, com as regras do kit (preto + #FACC15, Sora, sem whoosh), daria um short de lançamento por guia sem roteiro manual. Passo seguinte: piloto num guia já publicado e comparar com o explicavideo que fizemos do mesmo projeto.</p>
+<h2>academa-labs/manimgx — 2,6k★, MIT</h2>
+<p><strong>O que é.</strong> Motor de animação matemática e 3D com a <strong>API do Manim Community</strong>, mas renderizado em Rust + wgpu: o README mede 36 s de vídeo em 3 s (90× o Manim CE). <code>pip install manimgx</code> (Python 3.13+) traz fontes, Typst/LaTeX e o encoder; no Linux, sem GPU, usa o lavapipe (Vulkan em CPU) que vem junto. Roda também no navegador (Pyodide + WebGPU). Traz skill própria (<code>skills/manimgx</code>) que ensina o agente a montar a cena, inspecionar o layout e exportar.</p>
+<p><strong>Comparado ao hyperframes / video-codigo.</strong> Não concorre: resolve o que HTML faz mal — fórmula, gráfico de função, geometria, 3D com iluminação física (materiais PBR, oclusão, bloom). No ARCKHé AI, o mais próximo é o reel-ciencia-3d (Three.js via hyperframes), que é melhor para objetos e órgãos; manimgx é melhor para matemática e física abstrata.</p>
+<p><strong>Vale adotar?</strong> <strong>Sim, para aulas de matemática/física e cenas 3D abstratas</strong> (campos, órbitas, Fourier). Risco a conferir: rodar em ARM64 (spark-922b) e o desempenho do lavapipe em CPU — testar uma cena de 5 s antes de qualquer plano maior. A saída (MP4) entra no explicavideos/video-codigo como plano, com a narração local por cima.</p>
+<h2>Resumo</h2>
+<table>
+<tr><th>Repo</th><th>Adotar?</th><th>Para quê</th></tr>
+<tr><th>openfilm</th><th>sim, como editor</th><th>ajuste manual de filme pronto + folha de quadros</th></tr>
+<tr><th>brag</th><th>sim</th><th>short de lançamento de cada guia ARCKHé AI</th></tr>
+<tr><th>manimgx</th><th>sim, após teste em ARM</th><th>matemática, física e 3D abstrato</th></tr>
+</table>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-diretor/">arckhe-claude-diretor</a></div>
+</body>
+</html>
