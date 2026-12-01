@@ -8,6 +8,6 @@ Aspira, comprime, queima e sopra:
 • No bocal o gás sai rápido e o avião é empurrado para a frente
 
 Fontes: NASA Glenn e GE Aerospace.
-Motor 3D feito só com código, voz local. Série "Como funciona por dentro" — tem mais no arckhe.club.
+Motor 3D feito só com código, voz local. Série "Como funciona por dentro" — tem mais no https://linnoff88-dev.github.io/arckhe-claude-diretor.
 
 #aviacao #motorajato #engenharia #3d #arckhe
