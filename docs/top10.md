@@ -1,6 +1,6 @@
 # Top 10 e em alta — vídeo feito por código com agente
 
-Estrelas conferidas no GitHub em 07/11/2026. "Temos?" = se algum projeto ARCKHé AI já cobre o mesmo.
+Estrelas conferidas no GitHub em 07/11/2026. "Temos?" = se algum projeto ARCKHÉ AI já cobre o mesmo.
 
 ## Top 10 (ativos)
 

@@ -110,7 +110,7 @@
   {
    "id": "volta",
    "bloque": "b8",
-   "texto": "Como funciona por dentro. Tem mais no ARCKHé AI.",
+   "texto": "Como funciona por dentro. Tem mais no ARCKHÉ AI.",
    "inicio": 38.773,
    "fin": 41.993
   }
@@ -747,7 +747,7 @@
    "frase": "volta"
   },
   {
-   "texto": "ARCKHé AI.",
+   "texto": "ARCKHÉ AI.",
    "inicio": 41.307,
    "fin": 41.993,
    "frase": "volta"

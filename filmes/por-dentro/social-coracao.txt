@@ -7,6 +7,6 @@ Ele bate cerca de 100 mil vezes por dia e empurra uns 7.500 litros de sangue.
 • Quem dá o ritmo é um sinal elétrico que nasce no átrio direito
 
 Fontes: NHLBI (Institutos Nacionais de Saúde dos EUA) e Texas Heart Institute.
-Coração 3D feito só com código, voz local. Série "Como funciona por dentro" — tem mais no https://linnoff88-dev.github.io/arckhe-claude-diretor.
+Coração 3D feito só com código, voz local. Série "Como funciona por dentro" — tem mais no https://linnoff88-dev.github.io/arckhe-claude-diretor/arckhe-claude-diretor.
 
 #coracao #anatomia #ciencia #3d #arckhe

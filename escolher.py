@@ -88,9 +88,9 @@ def _porque(f, tipo, gpu, voz):
         partes.append("já traz narração" if f["voz"] == "sim" else "aceita a sua narração (voz local)")
     outros = [n for n in f["arckhe"] if n != f["nome"]]
     if f["grupo"] == "arckhe":
-        partes.append("projeto ARCKHé AI")
+        partes.append("projeto ARCKHÉ AI")
     elif outros:
-        partes.append("no ARCKHé AI o mesmo é coberto por " + ", ".join(outros))
+        partes.append("no ARCKHÉ AI o mesmo é coberto por " + ", ".join(outros))
     return "; ".join(partes)
 
 

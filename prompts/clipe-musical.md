@@ -42,7 +42,7 @@ Regra central: cada palavra-chave tem papel de arquitetura. ESPERAR é uma viga 
 ESPERA é uma carga pendurada. VOZ é um pilar. ESPAÇO é uma abertura. CHÃO é a plataforma
 onde a última frase fica de pé. Os papéis saem das próprias letras, não de desenhos atrás do texto.
 
-Cores: fundo #0c0c10, texto #F4F1EA, destaque #FACC15. Serifa forte para a fala,
+Cores: fundo #0a0a14, texto #F4F1EA, destaque #FACC15. Serifa forte para a fala,
 grotesca pesada para as palavras que sustentam. Nada de megafone, bandeira ou multidão.
 Trilha percussiva que bate nos encaixes. Tudo legível sem som.
 

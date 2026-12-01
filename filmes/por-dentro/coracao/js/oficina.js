@@ -4,7 +4,7 @@ import { THREE, W, H, clamp, lerp, ramp, io, out3, win, rng } from '../motor/bas
 import { RoomEnvironment } from './RoomEnvironment.js';
 
 // ------------------------------------------------------------- estúdio
-export function estudio(renderer, scene, { env = 0.55, centro = '#1b2330', borda = '#0c0c10', cy = 0.5 } = {}) {
+export function estudio(renderer, scene, { env = 0.55, centro = '#1b2330', borda = '#0a0a14', cy = 0.5 } = {}) {
   renderer.shadowMap.enabled = false;
   renderer.localClippingEnabled = true;
   renderer.toneMappingExposure = 1.05;
@@ -55,7 +55,7 @@ export function etiquetas(defs) {
     const ln = document.createElementNS(NS, 'polyline');
     ln.setAttribute('fill', 'none'); ln.setAttribute('stroke', 'rgba(255,255,255,0.85)'); ln.setAttribute('stroke-width', '3');
     const pt = document.createElementNS(NS, 'circle'); pt.setAttribute('r', '8');
-    pt.setAttribute('fill', d.q ? '#6C67BD' : '#ffffff'); pt.setAttribute('stroke', '#0c0c10'); pt.setAttribute('stroke-width', '3');
+    pt.setAttribute('fill', d.q ? '#6C67BD' : '#ffffff'); pt.setAttribute('stroke', '#0a0a14'); pt.setAttribute('stroke-width', '3');
     fios.appendChild(ln); fios.appendChild(pt);
     return { d, el, ln, pt };
   });

@@ -14,8 +14,8 @@
 Leia este projeto (README, código, guia) e faça o vídeo de lançamento:
 - Gancho nos 2 primeiros segundos com o ganho para quem usa (não o nome da tecnologia).
 - 2 ou 3 destaques, cada um mostrando algo real do projeto (comando, tela, resultado).
-- Fecho com o nome e "tudo no linnoff88-dev.github.io/arckhe-claude-diretor".
-- Cores: preto #0c0c10, amarelo #FACC15 só em destaque; títulos em Sora.
+- Fecho com o nome e "tudo no https://linnoff88-dev.github.io/arckhe-claude-diretor/arckhe-claude-diretor".
+- Cores: preto #0a0a14, amarelo #FACC15 só em destaque; títulos em Sora.
 - Sem voz; trilha e efeitos discretos, sem whoosh.
 - Nunca coloque chaves, e-mails ou caminhos internos na tela.
 Entregue também o texto curto para postar.

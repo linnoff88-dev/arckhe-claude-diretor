@@ -2,7 +2,7 @@
   "versao": "1.0.0",
   "estrelas_em": "2026-11-07",
   "legenda": {
-    "grupo": "selecao = 8 repos estudados a fundo; top10 = mais estrelados e ativos; em-alta = crescendo rápido em 2026; arckhe = projetos ARCKHé AI públicos",
+    "grupo": "selecao = 8 repos estudados a fundo; top10 = mais estrelados e ativos; em-alta = crescendo rápido em 2026; arckhe = projetos ARCKHÉ AI públicos",
     "gpu": "nao = roda em CPU; opcional = acelera com GPU mas roda sem; sim = precisa de GPU (WebGL/WebGPU pesado)",
     "voz": "sim = já traz narração; opcional = aceita narração de fora; nao = só música/sem fala",
     "tipos": "tipos de filme que a ferramenta resolve, em ordem de força (o 1º é onde ela é melhor)",
@@ -129,7 +129,7 @@
       "deps": "npx hyperframes doctor",
       "instalar": "npx skills add heygen-com/hyperframes  (ou: npx hyperframes init meu-filme)",
       "so_estudo": false,
-      "observacoes": "Motor-base do ARCKHé AI. Registry com ~450 peças. Evitar as partes pagas.",
+      "observacoes": "Motor-base do ARCKHÉ AI. Registry com ~450 peças. Evitar as partes pagas.",
       "arckhe": [
         "hyperframes",
         "explicavideos",
@@ -317,7 +317,7 @@
       "deps": "npx skills add https://github.com/latent-spaces/brag --skill brag-slim",
       "instalar": "no Claude Code: /plugin marketplace add latent-spaces/brag  e  /plugin install brag@brag",
       "so_estudo": false,
-      "observacoes": "Feito para o caso 'acabei um projeto, quero o vídeo'. Bom candidato a vídeo de lançamento de cada guia ARCKHé AI.",
+      "observacoes": "Feito para o caso 'acabei um projeto, quero o vídeo'. Bom candidato a vídeo de lançamento de cada guia ARCKHÉ AI.",
       "arckhe": [
         "hyperframes",
         "explicavideos"
@@ -394,7 +394,7 @@
       "deps": "npx -y openfilm@latest doctor",
       "instalar": "npx skills add openfilm/openfilm",
       "so_estudo": false,
-      "observacoes": "Biblioteca de música/SFX grátis. Voz e imagem geradas pedem chaves de serviços — no ARCKHé AI, usar voz local.",
+      "observacoes": "Biblioteca de música/SFX grátis. Voz e imagem geradas pedem chaves de serviços — no ARCKHÉ AI, usar voz local.",
       "arckhe": [
         "hyperframes",
         "video-codigo"
@@ -502,7 +502,7 @@
       "repo": "linnoff88-dev/video-codigo",
       "url": "https://github.com/linnoff88-dev/video-codigo",
       "estrelas": 0,
-      "licenca": "ARCKHé AI (conteúdo aberto)",
+      "licenca": "ARCKHÉ AI (conteúdo aberto)",
       "stack": "HTML/Canvas → MP4, voz local presa à palavra (Chatterbox via arckhevox)",
       "grupo": "arckhe",
       "tipos": [
@@ -517,7 +517,7 @@
       "deps": "./instalar.sh",
       "instalar": "git clone --depth 1 https://github.com/linnoff88-dev/video-codigo && cd video-codigo && ./instalar.sh",
       "so_estudo": false,
-      "observacoes": "Projeto ARCKHé AI. A voz é local (nada de API).",
+      "observacoes": "Projeto ARCKHÉ AI. A voz é local (nada de API).",
       "arckhe": [
         "video-codigo"
       ],
@@ -541,7 +541,7 @@
       "deps": "npm install",
       "instalar": "git clone --depth 1 https://github.com/linnoff88-dev/reel-ciencia-3d && cd reel-ciencia-3d && npm install",
       "so_estudo": false,
-      "observacoes": "Projeto ARCKHé AI. Render em CPU.",
+      "observacoes": "Projeto ARCKHÉ AI. Render em CPU.",
       "arckhe": [
         "reel-ciencia-3d"
       ],

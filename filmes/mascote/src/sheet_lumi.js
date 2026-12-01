@@ -9,7 +9,7 @@
   LOOPS.lumi = t => {
     paint(rectPts(-40, -40, W + 80, H + 80), { wash: '#F3EBDC', ink: null });
     letter('LUMI', W / 2, 110, 92, LUMI.y, { font: FONT(92), stroke: LUMI.black });
-    letter('MASCOTE DO ARCKHé AI', W / 2, 190, 34, PAL.ink, { font: FONT(34), ink: false });
+    letter('MASCOTE DO ARCKHÉ AI', W / 2, 190, 34, PAL.ink, { font: FONT(34), ink: false });
     const cw = W / 2, top = 250, ch = (H - top - 30) / 4;
     EMOS.forEach(([name, lab], i) => {
       const cx = cw * (i % 2) + cw / 2, gy = top + ch * Math.floor(i / 2) + ch - 100;

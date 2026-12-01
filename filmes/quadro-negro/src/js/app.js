@@ -89,7 +89,7 @@ function frame(t) {
   return c;
 }
 
-// ───────── legenda: palavra a palavra, discreta, Sora 700; a palavra dita em amarelo ARCKHé AI
+// ───────── legenda: palavra a palavra, discreta, Sora 700; a palavra dita em amarelo ARCKHÉ AI
 await document.fonts.load('40px Sora');
 const sc = document.getElementById('s'); sc.width = W; sc.height = H; const sx = sc.getContext('2d');
 const POR = H > W, FS = POR ? 50 : 40, BY = POR ? Math.round(H * .80) : H - 64;
@@ -102,7 +102,7 @@ function subtitle(t) {
   const sp = sx.measureText(' ').width, ws = q.words.map(w => sx.measureText(w.w).width);
   const tw = ws.reduce((x, y) => x + y, 0) + sp * (ws.length - 1), px = 22, py = 14;
   const x0 = (W - tw) / 2;
-  sx.globalAlpha = a * .55; sx.fillStyle = '#0c0c10'; sx.beginPath(); sx.roundRect(x0 - px, BY - FS - py + 6, tw + 2 * px, FS + 2 * py, 12); sx.fill();
+  sx.globalAlpha = a * .55; sx.fillStyle = '#0a0a14'; sx.beginPath(); sx.roundRect(x0 - px, BY - FS - py + 6, tw + 2 * px, FS + 2 * py, 12); sx.fill();
   sx.globalAlpha = a; let x = x0;
   q.words.forEach((w, i) => {
     sx.fillStyle = t >= w.t0 && t < (q.words[i + 1]?.t0 ?? q.t1) ? '#6C67BD' : '#f2f0ea';

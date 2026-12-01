@@ -298,21 +298,21 @@ export function build(W = 1920, H = 1080, TM) {
       const b = txtL('Agente ', x0, 640, cap, wd('f1', 2) - lead, { lspeed: 60 }); finS.push(...b);
       finS.push(...txtL('executa.', x0 + w1_, 640, cap, b.end + .02, { lspeed: 60, color: 'arckhe' }));
       const c = txtC('Tudo no', C1, 900, 72, wd('f2', 0) - lead, { lspeed: 70 }); finS.push(...c);
-      const d = txtC('ARCKHé AI', C1, 1130, 170, wd('f2', 2) - lead - .1, { lspeed: 48, color: 'arckhe', lw: .08 }); finS.push(...d);
-      const wd2 = latinWidth('ARCKHé AI', 170);
+      const d = txtC('ARCKHÉ AI', C1, 1130, 170, wd('f2', 2) - lead - .1, { lspeed: 48, color: 'arckhe', lw: .08 }); finS.push(...d);
+      const wd2 = latinWidth('ARCKHÉ AI', 170);
       finS.push(mk([[C1 - wd2 / 2, 1180], [C1 + wd2 / 2, 1172]], { w: 9, color: 'arckhe' }, d.end + .05, .3));
-      box('fim', 'ARCKHé AI', d);
+      box('fim', 'ARCKHÉ AI', d);
     } else {
       const a = txtC('Chat', C1, 330, 90, tf, { lspeed: 70 }); finS.push(...a);
       const a2 = txtC('responde.', C1, 450, 90, a.end + .02, { lspeed: 75 }); finS.push(...a2);
       const b = txtC('Agente', C1, 640, 104, wd('f1', 2) - lead, { lspeed: 60 }); finS.push(...b);
       finS.push(...txtC('executa.', C1, 780, 104, b.end + .02, { lspeed: 60, color: 'arckhe' }));
       finS.push(...txtC('Tudo no', C1, 980, 70, wd('f2', 0) - lead, { lspeed: 70 }));
-      const cap = fit('ARCKHé AI', 130, 860);
-      const d = txtC('ARCKHé AI', C1, 1160, cap, wd('f2', 2) - lead - .1, { lspeed: 48, color: 'arckhe', lw: .08 }); finS.push(...d);
-      const wd2 = latinWidth('ARCKHé AI', cap);
+      const cap = fit('ARCKHÉ AI', 130, 860);
+      const d = txtC('ARCKHÉ AI', C1, 1160, cap, wd('f2', 2) - lead - .1, { lspeed: 48, color: 'arckhe', lw: .08 }); finS.push(...d);
+      const wd2 = latinWidth('ARCKHÉ AI', cap);
       finS.push(mk([[C1 - wd2 / 2, 1205], [C1 + wd2 / 2, 1198]], { w: 9, color: 'arckhe' }, d.end + .05, .3));
-      box('fim', 'ARCKHé AI', d);
+      box('fim', 'ARCKHÉ AI', d);
     }
   }
   add(finS, null);

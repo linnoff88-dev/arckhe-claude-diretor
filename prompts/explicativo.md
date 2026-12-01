@@ -4,7 +4,7 @@
 
 **Objetivo:** explicativo narrado sobre um conceito técnico, cenas com uma ideia visual forte cada.
 
-**Ferramenta indicada:** [hyperframes](https://github.com/heygen-com/hyperframes) ou, no ARCKHé AI, [video-codigo](https://github.com/linnoff88-dev/video-codigo) (voz local presa à palavra).
+**Ferramenta indicada:** [hyperframes](https://github.com/heygen-com/hyperframes) ou, no ARCKHÉ AI, [video-codigo](https://github.com/linnoff88-dev/video-codigo) (voz local presa à palavra).
 
 **Prompt para colar:**
 
@@ -16,7 +16,7 @@ Público: quem nunca programou.
    atenção = fios que ligam palavras; camadas = empilhar folhas). Me mostre.
 2. Narração em PT com voz local; cada elemento entra na tela na palavra que o nomeia.
 3. Legenda curta queimada. Números na tela quando houver número na fala.
-4. 1920x1080, 30 fps. Paleta: fundo #0c0c10, texto claro, acento #FACC15.
+4. 1920x1080, 30 fps. Paleta: fundo #0a0a14, texto claro, acento #FACC15.
 5. Antes do render: confira se cada texto fica na tela o tempo de ler (≥ 0,3 s por palavra).
 ```
 

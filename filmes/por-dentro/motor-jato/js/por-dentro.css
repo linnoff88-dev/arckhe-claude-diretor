@@ -20,7 +20,7 @@
 #monitor .cont b { color: #6C67BD; }
 
 .pd-kicker { position: absolute; left: 0; right: 0; top: 262px; z-index: 7; text-align: center; opacity: 0;
-  font: 700 30px "JetBrains Mono", monospace; letter-spacing: .12em; color: #0c0c10; }
+  font: 700 30px "JetBrains Mono", monospace; letter-spacing: .12em; color: #0a0a14; }
 .pd-kicker { width: max-content; margin: 0 auto; background: #6C67BD; padding: 8px 18px; border-radius: 8px; }
 .pd-titulo { top: 340px; }
 .pd-titulo h1 { font-size: 112px; line-height: 1.0; }
@@ -37,7 +37,7 @@
 #som-tum { left: 90px; top: 1040px; } #som-ta { right: 110px; top: 1040px; color: #6C67BD; }
 
 .pd-fecho { position: absolute; left: 0; right: 0; top: 300px; z-index: 7; text-align: center; opacity: 0; }
-.pd-fecho .k { display: inline-block; font: 700 30px "JetBrains Mono", monospace; letter-spacing: .14em; color: #0c0c10;
+.pd-fecho .k { display: inline-block; font: 700 30px "JetBrains Mono", monospace; letter-spacing: .14em; color: #0a0a14;
   background: #6C67BD; padding: 8px 18px; border-radius: 8px; }
 .pd-fecho h2 { font: 800 92px/1.02 Sora, sans-serif; color: #fff; margin-top: 22px; text-shadow: 0 4px 24px rgba(0,0,0,.6); }
 .pd-fecho h2 em { font-style: normal; color: #6C67BD; }

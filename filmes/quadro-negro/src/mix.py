@@ -1,7 +1,7 @@
 """Som do filme -> out/mix_<tag>.wav (48 kHz estéreo, exatamente DUR s).
 uso: python3 mix.py <events.json> <voz.wav> <saida.wav>
 Voz do Nei (Chatterbox local) na frente; giz real (gravações CC0/CC BY cortadas em grãos, foley/lib) bem baixo, um
-grão por traço; apagador = passe de feltro; tom de sala quase inaudível. Sem música, sem whoosh (regra ARCKHé AI D7)."""
+grão por traço; apagador = passe de feltro; tom de sala quase inaudível. Sem música, sem whoosh (regra ARCKHÉ AI D7)."""
 import sys, os, json
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, resample_poly

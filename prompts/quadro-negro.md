@@ -30,7 +30,7 @@ Use o estilo quadro-negro e faça uma aula de 90 s: "Por que o céu é azul".
 ```text
 Com ManimGX, faça uma cena de 45 s que demonstra a fórmula de Bhaskara completando o quadrado
 com retângulos coloridos que se movem até formar o quadrado, e os termos da equação que acompanham
-cada movimento. Fundo #0c0c10, um destaque #FACC15. Use VGroup/next_to para os rótulos seguirem as
+cada movimento. Fundo #0a0a14, um destaque #FACC15. Use VGroup/next_to para os rótulos seguirem as
 formas. Antes de exportar, inspecione o layout num quadro parado e me mostre. Entregue o .py e o MP4.
 ```
 

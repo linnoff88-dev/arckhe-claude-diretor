@@ -1,6 +1,6 @@
-// lumi.js: Lumi, the ARCKHé AI mascot — a small light bulb that lights up when it learns something.
+// lumi.js: Lumi, the ARCKHÉ AI mascot — a small light bulb that lights up when it learns something.
 // Painted with the same kit as Clawd (p5.brush, flat wash + boiling ink), but a new character: a round glass head in
-// ARCKHé AI yellow (#6C67BD), a dark screw-cap body, two thin noodle arms, two stubby legs, a filament curl on top.
+// ARCKHÉ AI yellow (#6C67BD), a dark screw-cap body, two thin noodle arms, two stubby legs, a filament curl on top.
 // (x, y) = ground point between the feet; u = size unit. Lumi is about 9.6u wide and 13u tall.
 //
 // Body-local coordinates (front view): glass circle centre (0, -8.2u), radius 4.8u; neck at y -3.6u; cap -3.6u..-1.8u;
@@ -9,7 +9,7 @@
 //
 // Extra options on top of clawd()'s face/pose ones (eyes, mouth, lookX/Y, squint, blush, gloom, emote, dx, dy, sq, rot,
 // flip, aL, aR, walk, tint):
-//   lit 0..1     the glass glows (0 = unlit grey glass, 1 = full ARCKHé AI yellow + halo)
+//   lit 0..1     the glass glows (0 = unlit grey glass, 1 = full ARCKHÉ AI yellow + halo)
 //   flick        0..1 extra filament flicker (for the "about to get it" moment)
 //   cap 0..1     the graduation cap (1 = sitting on the head; < 1 = still falling, from above)
 //   haloA        multiply the halo strength (default 1)
