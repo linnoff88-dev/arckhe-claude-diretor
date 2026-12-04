@@ -23,9 +23,9 @@ Entregue também o texto curto para postar.
 
 **Como conferir:** o gancho é entendível sem som? Algum segredo/caminho local aparece em algum quadro (folha a cada 1 s)? Duração 20 s ± 0,5.
 
-## 2. Promo carckhetográfica de produto
+## 2. Promo cinematográfica de produto
 
-**Objetivo:** 30 s de promo com planos de carckhe (close, travelling, revelação) para um app ou produto.
+**Objetivo:** 30 s de promo com planos de cinema (close, travelling, revelação) para um app ou produto.
 
 **Ferramenta indicada:** [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) (Remotion) ou [huashu-motion](https://github.com/alchaincyf/huashu-motion).
 

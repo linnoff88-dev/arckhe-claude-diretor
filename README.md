@@ -32,7 +32,7 @@ python3 escolher.py --tipo explicativo --gpu nao --voz sim
 ./instalar.sh hyperframes                             # clona em ~/diretor-repos/hyperframes
 ```
 
-Tipos: `desenho`, `clipe`, `lancamento`, `explicativo`, `estilo-carckhe`, `ciencia-3d`, `matematica`, `dados`, `b-roll`, `quadro-negro` (`python3 escolher.py --listar`).
+Tipos: `desenho`, `clipe`, `lancamento`, `explicativo`, `estilo-cinema`, `ciencia-3d`, `matematica`, `dados`, `b-roll`, `quadro-negro` (`python3 escolher.py --listar`).
 
 Exemplo de saída:
 

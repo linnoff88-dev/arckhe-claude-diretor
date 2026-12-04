@@ -86,8 +86,8 @@ class TestRecomendar(unittest.TestCase):
         recs = self._checa("explicativo", voz="sim")
         self.assertIn(recs[0]["nome"], ("hyperframes", "video-codigo", "lemo-opuscar"))
 
-    def test_estilo_carckhe(self):
-        recs = self._checa("estilo-carckhe")
+    def test_estilo_cinema(self):
+        recs = self._checa("estilo-cinema")
         self.assertEqual(recs[0]["nome"], "lemo-opuscar")
 
     def test_ciencia_3d(self):

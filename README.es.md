@@ -32,7 +32,7 @@ python3 escolher.py --tipo explicativo --gpu nao --voz sim
 ./instalar.sh hyperframes                             # clona en ~/diretor-repos/hyperframes
 ```
 
-Tipos: `desenho`, `clipe`, `lancamento`, `explicativo`, `estilo-carckhe`, `ciencia-3d`, `matematica`, `dados`, `b-roll`, `quadro-negro` (`python3 escolher.py --listar`).
+Tipos: `desenho`, `clipe`, `lancamento`, `explicativo`, `estilo-cinema`, `ciencia-3d`, `matematica`, `dados`, `b-roll`, `quadro-negro` (`python3 escolher.py --listar`).
 
 Ejemplo de salida:
 
@@ -83,4 +83,4 @@ Cubren cada tipo de película, los filtros de GPU y voz, el modo interactivo, la
 
 MIT — consulta [LICENSE](LICENSE). Cada herramienta listada tiene su propia licencia (campo `licenca` en `repos.json`).
 
-Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-diretor/arckhe-claude-diretor) — contenido abierto y gratuito sobre IA en la práctica.
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-diretor/) — contenido abierto y gratuito sobre IA en la práctica.

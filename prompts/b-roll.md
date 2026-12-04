@@ -4,7 +4,7 @@
 
 **Objetivo:** pegar um vídeo seu falando para a câmera e trocar o fundo por animação que segue o que você diz.
 
-**Ferramenta indicada:** [video-codigo](https://github.com/linnoff88-dev/video-codigo) + skill talking-head-b-roll do [motion-skills](https://github.com/iart-ai/motion-skills).
+**Ferramenta indicada:** [video-codigo](https://github.com/linnoff88-dev/arckhe-video-codigo) + skill talking-head-b-roll do [motion-skills](https://github.com/iart-ai/motion-skills).
 
 **Prompt para colar:**
 
@@ -40,7 +40,7 @@ por cima. Liste os trechos encontrados antes de renderizar.
 
 **Objetivo:** sobrepor números e ícones a um vídeo falado exatamente quando a palavra é dita.
 
-**Ferramenta indicada:** [video-codigo](https://github.com/linnoff88-dev/video-codigo) (tempo por palavra).
+**Ferramenta indicada:** [video-codigo](https://github.com/linnoff88-dev/arckhe-video-codigo) (tempo por palavra).
 
 **Prompt para colar:**
 

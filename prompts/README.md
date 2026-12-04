@@ -9,7 +9,7 @@ Três prompts por tipo de filme. Cada um traz: **objetivo**, **ferramenta indica
 | [lancamento-produto.md](lancamento-produto.md) | lançamento de produto/projeto | `lancamento` |
 | [explicativo.md](explicativo.md) | explicativo narrado, dados | `explicativo`, `dados` |
 | [ciencia-3d.md](ciencia-3d.md) | ciência em 3D | `ciencia-3d` |
-| [quadro-negro.md](quadro-negro.md) | quadro-negro, matemática, estilo de carckhe | `quadro-negro`, `matematica`, `estilo-carckhe` |
+| [quadro-negro.md](quadro-negro.md) | quadro-negro, matemática, estilo de cinema | `quadro-negro`, `matematica`, `estilo-cinema` |
 | [b-roll.md](b-roll.md) | b-roll para vídeo falado | `b-roll` |
 
 ## Regras que valem para todos

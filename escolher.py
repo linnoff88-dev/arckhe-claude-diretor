@@ -23,7 +23,7 @@ TIPOS = {
     "clipe": ("Clipe musical", "prompts/clipe-musical.md"),
     "lancamento": ("Lançamento de produto / projeto", "prompts/lancamento-produto.md"),
     "explicativo": ("Vídeo explicativo narrado", "prompts/explicativo.md"),
-    "estilo-carckhe": ("Estilo de carckhe (telejornal, plano-sequência, arte…)", "prompts/quadro-negro.md"),
+    "estilo-cinema": ("Estilo de cinema (telejornal, plano-sequência, arte…)", "prompts/quadro-negro.md"),
     "ciencia-3d": ("Ciência em 3D (por dentro de algo)", "prompts/ciencia-3d.md"),
     "matematica": ("Matemática animada", "prompts/quadro-negro.md"),
     "dados": ("Dados e gráficos animados", "prompts/explicativo.md"),

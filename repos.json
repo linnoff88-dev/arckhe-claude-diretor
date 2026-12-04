@@ -19,7 +19,7 @@
       "stack": "JavaScript, HTML/Canvas, ffmpeg, TTS local (Kokoro)",
       "grupo": "selecao",
       "tipos": [
-        "estilo-carckhe",
+        "estilo-cinema",
         "quadro-negro",
         "explicativo",
         "desenho",
@@ -335,7 +335,7 @@
       "tipos": [
         "lancamento"
       ],
-      "resolve": "promo de produto carckhetográfica e editável: 124 receitas de plano, 150 movimentos",
+      "resolve": "promo de produto cinematográfica e editável: 124 receitas de plano, 150 movimentos",
       "peso": "médio (Remotion)",
       "gpu": "nao",
       "voz": "opcional",
@@ -357,7 +357,7 @@
       "stack": "Python (uv) + Playwright + ffmpeg",
       "grupo": "top10",
       "tipos": [
-        "estilo-carckhe",
+        "estilo-cinema",
         "desenho",
         "explicativo"
       ],
@@ -410,7 +410,7 @@
       "stack": "Skill + Bun + Playwright",
       "grupo": "em-alta",
       "tipos": [
-        "estilo-carckhe"
+        "estilo-cinema"
       ],
       "resolve": "refaz uma animação de referência quadro a quadro até bater pixel com o original",
       "peso": "médio (Bun + Chromium + ffmpeg estático)",
@@ -456,7 +456,7 @@
       "stack": "Skill + Python (playwright, numpy, scipy, Pillow, matplotlib)",
       "grupo": "em-alta",
       "tipos": [
-        "estilo-carckhe",
+        "estilo-cinema",
         "explicativo"
       ],
       "resolve": "filme em plano-sequência: cada ideia nasce da anterior, sem corte para o próximo slide",

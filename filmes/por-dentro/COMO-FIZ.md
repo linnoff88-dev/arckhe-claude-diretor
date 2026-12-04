@@ -1,7 +1,7 @@
 # Como fiz — série "Como funciona por dentro" (reels 9:16 em 3D, só código)
 
 Dois episódios: **1 · Seu coração por dentro** (`coracao/`, 44,9 s) e **2 · Motor a jato por dentro** (`motor-jato/`, 50,0 s).
-Motor: [reel-ciencia-3d](https://github.com/linnoff88-dev/reel-ciencia-3d) (HyperFrames + Three.js, voz local do Nei presa à palavra).
+Motor: [reel-ciencia-3d](https://github.com/linnoff88-dev/arckhe-reel-ciencia-3d) (HyperFrames + Three.js, voz local do Nei presa à palavra).
 Nada de IA de imagem ou vídeo: os modelos 3D são construídos em código (esfera deformada, tornos, tubos, pás torcidas).
 
 ## Pré-requisitos
