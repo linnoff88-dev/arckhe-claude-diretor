@@ -83,4 +83,4 @@ Cobrem cada tipo de filme, os filtros de GPU e voz, o modo interativo, a saída 
 
 MIT — veja [LICENSE](LICENSE). Cada ferramenta listada tem a sua própria licença (campo `licenca` no `repos.json`).
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-diretor) — conteúdo aberto e gratuito sobre IA na prática.
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-diretor/) — conteúdo aberto e gratuito sobre IA na prática.
